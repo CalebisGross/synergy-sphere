@@ -4,6 +4,7 @@ import { geoAitoff } from 'd3-geo-projection' // Fallback if Polygon fails, but 
 // Actually, standard d3-geo-projection has 'geoAitoff' which is adequate, but 'geoPolyhedralWaterman' or similar is closer.
 // For TRUE Dymaxion, we need d3-geo-polygon.
 import { geoIcosahedral } from 'd3-geo-polygon'
+import { loadWorldDataSubset, loadWorldData } from '../data/dataLoader'
 
 // Constants
 const EARTH_RADIUS_KM = 6371
@@ -96,43 +97,9 @@ export const useSimulatorStore = create<SimulatorState>((set, get) => ({
     cumulativeResourcesDelivered: 0,
     cumulativeResourcesConsumed: 0,
 
-    nodes: [
-        {
-            id: 'n1', name: 'Sahara Solar Array', lat: 23.4162, lng: 25.6628, type: 'generation',
-            resources: [
-                { type: 'energy', output: 50000, demand: 0, currentLoad: 0 },
-                { type: 'water', output: 0, demand: 2000, currentLoad: 0 }
-            ]
-        },
-        {
-            id: 'n2', name: 'London Metro Hub', lat: 51.5074, lng: -0.1278, type: 'consumption',
-            resources: [
-                { type: 'energy', output: 0, demand: 15000, currentLoad: 0 },
-                { type: 'water', output: 0, demand: 5000, currentLoad: 0 }
-            ]
-        },
-        {
-            id: 'n3', name: 'Tokyo Grid', lat: 35.6762, lng: 139.6503, type: 'consumption',
-            resources: [
-                { type: 'energy', output: 1000, demand: 20000, currentLoad: 0 },
-                { type: 'materials', output: 5000, demand: 10000, currentLoad: 0 }
-            ]
-        },
-        {
-            id: 'n4', name: 'Amazon Hydro', lat: -3.4653, lng: -62.2159, type: 'generation',
-            resources: [
-                { type: 'energy', output: 30000, demand: 0, currentLoad: 0 },
-                { type: 'water', output: 50000, demand: 0, currentLoad: 0 }
-            ]
-        },
-        {
-            id: 'n5', name: 'NY Metro Hub', lat: 40.7128, lng: -74.0060, type: 'consumption',
-            resources: [
-                { type: 'energy', output: 0, demand: 18000, currentLoad: 0 },
-                { type: 'materials', output: 0, demand: 8000, currentLoad: 0 }
-            ]
-        },
-    ],
+    // Load real-world data: 100 power plants + 50 cities = 150 nodes (performance-optimized default)
+    // Use loadWorldData() for full dataset (694 nodes) or adjust subset via loadWorldDataSubset()
+    nodes: loadWorldDataSubset(100, 50),
     links: [],
     selectedNodeId: null,
 

@@ -3,6 +3,7 @@ import { GlobalDashboard } from './components/ui/GlobalDashboard'
 import { OptimizationControls } from './components/ui/OptimizationControls'
 import { InfoPanel } from './components/ui/InfoPanel'
 import { GameStatusOverlay } from './components/ui/GameStatusOverlay'
+import { Attribution } from './components/ui/Attribution'
 
 function App() {
   return (
@@ -12,6 +13,7 @@ function App() {
       <OptimizationControls />
       <InfoPanel />
       <GameStatusOverlay />
+      <Attribution />
     </div>
   )
 }

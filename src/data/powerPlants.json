@@ -1,0 +1,4502 @@
+[
+  {
+    "id": "WRI1000452",
+    "name": "Three Gorges Dam",
+    "lat": 30.8235,
+    "lng": 111.0032,
+    "capacityMw": 22500,
+    "fuelType": "Hydro",
+    "country": "China"
+  },
+  {
+    "id": "WRI1070877",
+    "name": "Baihetan Dam",
+    "lat": 28.2606,
+    "lng": 103.6484,
+    "capacityMw": 13050,
+    "fuelType": "Hydro",
+    "country": "China"
+  },
+  {
+    "id": "WRI1000453",
+    "name": "Xiluodu",
+    "lat": 28.26,
+    "lng": 103.65,
+    "capacityMw": 12600,
+    "fuelType": "Hydro",
+    "country": "China"
+  },
+  {
+    "id": "WRI1003821",
+    "name": "Surgutskaya GRES-2",
+    "lat": 61.2794,
+    "lng": 73.4889,
+    "capacityMw": 8865,
+    "fuelType": "Gas",
+    "country": "Russia"
+  },
+  {
+    "id": "WRI1018677",
+    "name": "Simon Bolivar (Guri)",
+    "lat": 7.7659,
+    "lng": -62.9982,
+    "capacityMw": 8851,
+    "fuelType": "Hydro",
+    "country": "Venezuela"
+  },
+  {
+    "id": "BRA0002889",
+    "name": "Tucuruí",
+    "lat": -3.8322,
+    "lng": -49.6522,
+    "capacityMw": 8535,
+    "fuelType": "Hydro",
+    "country": "Brazil"
+  },
+  {
+    "id": "WRI1000679",
+    "name": "Kashiwazaki Kariwa",
+    "lat": 37.4259,
+    "lng": 138.5941,
+    "capacityMw": 8212,
+    "fuelType": "Nuclear",
+    "country": "Japan"
+  },
+  {
+    "id": "BRA0001161",
+    "name": "Itaipu (Parte Brasileira)",
+    "lat": -25.4269,
+    "lng": -54.5931,
+    "capacityMw": 7000,
+    "fuelType": "Hydro",
+    "country": "Brazil"
+  },
+  {
+    "id": "WRI1075600",
+    "name": "East Hope Metals Wucaiwan power station",
+    "lat": 44.6885,
+    "lng": 89.1138,
+    "capacityMw": 7000,
+    "fuelType": "Coal",
+    "country": "China"
+  },
+  {
+    "id": "WRI1022983",
+    "name": "Itaipu Binacional Dam (Paraguay part)",
+    "lat": -25.4081,
+    "lng": -54.5889,
+    "capacityMw": 7000,
+    "fuelType": "Hydro",
+    "country": "Paraguay"
+  },
+  {
+    "id": "USA0006163",
+    "name": "Grand Coulee",
+    "lat": 47.9575,
+    "lng": -118.9773,
+    "capacityMw": 6809,
+    "fuelType": "Hydro",
+    "country": "United States of America"
+  },
+  {
+    "id": "WRI1030705",
+    "name": "SHAIBA (SEC)",
+    "lat": 20.63,
+    "lng": 39.555,
+    "capacityMw": 6794,
+    "fuelType": "Oil",
+    "country": "Saudi Arabia"
+  },
+  {
+    "id": "WRI1070659",
+    "name": "Datang Tuoketuo power station",
+    "lat": 40.1947,
+    "lng": 111.3589,
+    "capacityMw": 6720,
+    "fuelType": "Coal",
+    "country": "China"
+  },
+  {
+    "id": "WRI1000454",
+    "name": "Xiangjiaba",
+    "lat": 28.6437,
+    "lng": 104.393,
+    "capacityMw": 6448,
+    "fuelType": "Hydro",
+    "country": "China"
+  },
+  {
+    "id": "WRI1000455",
+    "name": "Longtan",
+    "lat": 25.0277,
+    "lng": 107.0431,
+    "capacityMw": 6300,
+    "fuelType": "Hydro",
+    "country": "China"
+  },
+  {
+    "id": "WRI1023878",
+    "name": "Gansu Wind Farm",
+    "lat": 40.6876,
+    "lng": 95.7329,
+    "capacityMw": 6000,
+    "fuelType": "Wind",
+    "country": "China"
+  },
+  {
+    "id": "WRI1003739",
+    "name": "Krasnoyarsk",
+    "lat": 55.9367,
+    "lng": 92.2956,
+    "capacityMw": 6000,
+    "fuelType": "Hydro",
+    "country": "Russia"
+  },
+  {
+    "id": "WRI1005114",
+    "name": "Zaporozhye",
+    "lat": 47.5119,
+    "lng": 34.5863,
+    "capacityMw": 6000,
+    "fuelType": "Nuclear",
+    "country": "Ukraine"
+  },
+  {
+    "id": "WRI1000217",
+    "name": "Hanbit",
+    "lat": 35.4105,
+    "lng": 126.4175,
+    "capacityMw": 5900,
+    "fuelType": "Nuclear",
+    "country": "South Korea"
+  },
+  {
+    "id": "WRI1000218",
+    "name": "Hanul",
+    "lat": 37.0931,
+    "lng": 129.383,
+    "capacityMw": 5900,
+    "fuelType": "Nuclear",
+    "country": "South Korea"
+  },
+  {
+    "id": "WRI1000456",
+    "name": "Nuozhadu",
+    "lat": 22.6409,
+    "lng": 100.4287,
+    "capacityMw": 5850,
+    "fuelType": "Hydro",
+    "country": "China"
+  },
+  {
+    "id": "WRI1008685",
+    "name": "Az Zour South CCGT",
+    "lat": 28.7072,
+    "lng": 48.3742,
+    "capacityMw": 5805,
+    "fuelType": "Gas",
+    "country": "Kuwait"
+  },
+  {
+    "id": "WRI1003692",
+    "name": "CHP-23",
+    "lat": 55.9162,
+    "lng": 37.6879,
+    "capacityMw": 5690,
+    "fuelType": "Gas",
+    "country": "Russia"
+  },
+  {
+    "id": "CAN0002223",
+    "name": "Robert-Bourassa",
+    "lat": 53.7818,
+    "lng": -77.5305,
+    "capacityMw": 5616,
+    "fuelType": "Hydro",
+    "country": "Canada"
+  },
+  {
+    "id": "WRI1000364",
+    "name": "Taizhong Taichung",
+    "lat": 24.2131,
+    "lng": 120.485,
+    "capacityMw": 5500,
+    "fuelType": "Coal",
+    "country": "Taiwan"
+  },
+  {
+    "id": "WRI1023817",
+    "name": "Bełchatów",
+    "lat": 51.2679,
+    "lng": 19.3265,
+    "capacityMw": 5472,
+    "fuelType": "Coal",
+    "country": "Poland"
+  },
+  {
+    "id": "WRI1002735",
+    "name": "GRAVELINES",
+    "lat": 51.0141,
+    "lng": 2.1332,
+    "capacityMw": 5460,
+    "fuelType": "Nuclear",
+    "country": "France"
+  },
+  {
+    "id": "CAN0002128",
+    "name": "Churchill Falls",
+    "lat": 53.5294,
+    "lng": -63.9651,
+    "capacityMw": 5428,
+    "fuelType": "Hydro",
+    "country": "Canada"
+  },
+  {
+    "id": "WRI1008692",
+    "name": "Sabiya",
+    "lat": 29.567,
+    "lng": 48.171,
+    "capacityMw": 5366.5,
+    "fuelType": "Gas",
+    "country": "Kuwait"
+  },
+  {
+    "id": "WRI1000941",
+    "name": "PLTU Paiton I Unit 7 & 8",
+    "lat": -7.7184,
+    "lng": 113.5827,
+    "capacityMw": 5355,
+    "fuelType": "Coal",
+    "country": "Indonesia"
+  },
+  {
+    "id": "WRI1002752",
+    "name": "PALUEL",
+    "lat": 49.8582,
+    "lng": 0.6354,
+    "capacityMw": 5320,
+    "fuelType": "Nuclear",
+    "country": "France"
+  },
+  {
+    "id": "WRI1070165",
+    "name": "Waigaoqiao power station",
+    "lat": 31.3536,
+    "lng": 121.6003,
+    "capacityMw": 5240,
+    "fuelType": "Coal",
+    "country": "China"
+  },
+  {
+    "id": "WRI1002703",
+    "name": "CATTENOM",
+    "lat": 49.416,
+    "lng": 6.2169,
+    "capacityMw": 5200,
+    "fuelType": "Nuclear",
+    "country": "France"
+  },
+  {
+    "id": "WRI1000187",
+    "name": "Yeongheung",
+    "lat": 37.2369,
+    "lng": 126.4361,
+    "capacityMw": 5080,
+    "fuelType": "Coal",
+    "country": "South Korea"
+  },
+  {
+    "id": "WRI1070245",
+    "name": "Guodian Beilun power station",
+    "lat": 29.9433,
+    "lng": 121.8131,
+    "capacityMw": 5060,
+    "fuelType": "Coal",
+    "country": "China"
+  },
+  {
+    "id": "WRI1000621",
+    "name": "Futtsu",
+    "lat": 35.3421,
+    "lng": 139.8319,
+    "capacityMw": 5040,
+    "fuelType": "Gas",
+    "country": "Japan"
+  },
+  {
+    "id": "WRI1070085",
+    "name": "Guohua Taishan power station",
+    "lat": 21.8664,
+    "lng": 112.9228,
+    "capacityMw": 5000,
+    "fuelType": "Coal",
+    "country": "China"
+  },
+  {
+    "id": "WRI1070511",
+    "name": "Jiaxing power station",
+    "lat": 30.6283,
+    "lng": 121.1436,
+    "capacityMw": 5000,
+    "fuelType": "Coal",
+    "country": "China"
+  },
+  {
+    "id": "WRI1008743",
+    "name": "Shuweihat S1",
+    "lat": 24.165,
+    "lng": 52.568,
+    "capacityMw": 4889,
+    "fuelType": "Gas",
+    "country": "United Arab Emirates"
+  },
+  {
+    "id": "WRI1000617",
+    "name": "Higashi Niigata",
+    "lat": 37.9963,
+    "lng": 139.2373,
+    "capacityMw": 4810,
+    "fuelType": "Gas",
+    "country": "Japan"
+  },
+  {
+    "id": "WRI1000636",
+    "name": "Kawagoe",
+    "lat": 35.0076,
+    "lng": 136.689,
+    "capacityMw": 4802,
+    "fuelType": "Gas",
+    "country": "Japan"
+  },
+  {
+    "id": "IND0000503",
+    "name": "VINDH_CHAL STPS",
+    "lat": 24.0983,
+    "lng": 82.6719,
+    "capacityMw": 4760,
+    "fuelType": "Coal",
+    "country": "India"
+  },
+  {
+    "id": "WRI1000457",
+    "name": "Ahai",
+    "lat": 27.3488,
+    "lng": 100.5061,
+    "capacityMw": 4750,
+    "fuelType": "Hydro",
+    "country": "China"
+  },
+  {
+    "id": "WRI1000684",
+    "name": "Ohi",
+    "lat": 35.5424,
+    "lng": 135.6544,
+    "capacityMw": 4710,
+    "fuelType": "Nuclear",
+    "country": "Japan"
+  },
+  {
+    "id": "IND0000278",
+    "name": "MUNDRA TPP",
+    "lat": 22.823,
+    "lng": 69.5532,
+    "capacityMw": 4620,
+    "fuelType": "Coal",
+    "country": "India"
+  },
+  {
+    "id": "WRI1070763",
+    "name": "CPI Pingwei power station",
+    "lat": 32.6842,
+    "lng": 116.9021,
+    "capacityMw": 4540,
+    "fuelType": "Coal",
+    "country": "China"
+  },
+  {
+    "id": "WRI1072548",
+    "name": "Zouxian power station",
+    "lat": 35.3256,
+    "lng": 116.9261,
+    "capacityMw": 4540,
+    "fuelType": "Coal",
+    "country": "China"
+  },
+  {
+    "id": "WRI1070203",
+    "name": "Datong - Tashan Coal",
+    "lat": 39.9261,
+    "lng": 113.0843,
+    "capacityMw": 4520,
+    "fuelType": "Coal",
+    "country": "China"
+  },
+  {
+    "id": "WRI1003674",
+    "name": "Bratsk HPP",
+    "lat": 56.2861,
+    "lng": 101.7842,
+    "capacityMw": 4500,
+    "fuelType": "Hydro",
+    "country": "Russia"
+  },
+  {
+    "id": "WRI1070183",
+    "name": "Huaneng Qinbei power station",
+    "lat": 35.1679,
+    "lng": 112.7162,
+    "capacityMw": 4400,
+    "fuelType": "Coal",
+    "country": "China"
+  },
+  {
+    "id": "WRI1000458",
+    "name": "Jinping II",
+    "lat": 28.2485,
+    "lng": 101.6445,
+    "capacityMw": 4400,
+    "fuelType": "Hydro",
+    "country": "China"
+  },
+  {
+    "id": "WRI1070515",
+    "name": "Ninghai power station",
+    "lat": 29.481,
+    "lng": 121.5109,
+    "capacityMw": 4400,
+    "fuelType": "Coal",
+    "country": "China"
+  },
+  {
+    "id": "WRI1000678",
+    "name": "Fukushima Daina",
+    "lat": 37.3164,
+    "lng": 141.0265,
+    "capacityMw": 4400,
+    "fuelType": "Nuclear",
+    "country": "Japan"
+  },
+  {
+    "id": "WRI1000623",
+    "name": "Hirono",
+    "lat": 37.2351,
+    "lng": 141.0162,
+    "capacityMw": 4400,
+    "fuelType": "Oil",
+    "country": "Japan"
+  },
+  {
+    "id": "WRI1000622",
+    "name": "Kashima",
+    "lat": 35.9409,
+    "lng": 140.6888,
+    "capacityMw": 4400,
+    "fuelType": "Oil",
+    "country": "Japan"
+  },
+  {
+    "id": "WRI1000161",
+    "name": "Bang Pakong",
+    "lat": 13.501,
+    "lng": 101.0253,
+    "capacityMw": 4384,
+    "fuelType": "Gas",
+    "country": "Thailand"
+  },
+  {
+    "id": "WRI1000370",
+    "name": "Dah-Tarn",
+    "lat": 25.027,
+    "lng": 121.048,
+    "capacityMw": 4380,
+    "fuelType": "Gas",
+    "country": "Taiwan"
+  },
+  {
+    "id": "WRI1030697",
+    "name": "RABIGH",
+    "lat": 22.66,
+    "lng": 39.033,
+    "capacityMw": 4348.299999999998,
+    "fuelType": "Oil",
+    "country": "Saudi Arabia"
+  },
+  {
+    "id": "USA0056407",
+    "name": "West County Energy Center",
+    "lat": 26.6986,
+    "lng": -80.3747,
+    "capacityMw": 4263,
+    "fuelType": "Gas",
+    "country": "United States of America"
+  },
+  {
+    "id": "WRI1000459",
+    "name": "Pu Bu Gou",
+    "lat": 29.21,
+    "lng": 102.84,
+    "capacityMw": 4260,
+    "fuelType": "Hydro",
+    "country": "China"
+  },
+  {
+    "id": "WRI1030653",
+    "name": "GHAZLAN",
+    "lat": 26.85,
+    "lng": 49.896,
+    "capacityMw": 4256,
+    "fuelType": "Gas",
+    "country": "Saudi Arabia"
+  },
+  {
+    "id": "USA0006008",
+    "name": "Palo Verde",
+    "lat": 33.3881,
+    "lng": -112.8617,
+    "capacityMw": 4209.6,
+    "fuelType": "Nuclear",
+    "country": "United States of America"
+  },
+  {
+    "id": "WRI1070440",
+    "name": "Houshi power station",
+    "lat": 24.3031,
+    "lng": 118.1261,
+    "capacityMw": 4200,
+    "fuelType": "Coal",
+    "country": "China"
+  },
+  {
+    "id": "WRI1070649",
+    "name": "Huaneng Yuhuan power station",
+    "lat": 28.1142,
+    "lng": 121.1398,
+    "capacityMw": 4200,
+    "fuelType": "Coal",
+    "country": "China"
+  },
+  {
+    "id": "WRI1000460",
+    "name": "Laxiwa",
+    "lat": 36.0703,
+    "lng": 101.1855,
+    "capacityMw": 4200,
+    "fuelType": "Hydro",
+    "country": "China"
+  },
+  {
+    "id": "WRI1000461",
+    "name": "Xiaowan",
+    "lat": 24.7043,
+    "lng": 100.0913,
+    "capacityMw": 4200,
+    "fuelType": "Hydro",
+    "country": "China"
+  },
+  {
+    "id": "WRI1000362",
+    "name": "Mailao",
+    "lat": 23.8033,
+    "lng": 120.1902,
+    "capacityMw": 4200,
+    "fuelType": "Coal",
+    "country": "Taiwan"
+  },
+  {
+    "id": "WRI1061022",
+    "name": "Hongyanhe",
+    "lat": 39.8,
+    "lng": 121.48,
+    "capacityMw": 4183,
+    "fuelType": "Nuclear",
+    "country": "China"
+  },
+  {
+    "id": "WRI1000255",
+    "name": "Manjung power station",
+    "lat": 4.1586,
+    "lng": 100.6423,
+    "capacityMw": 4180,
+    "fuelType": "Coal",
+    "country": "Malaysia"
+  },
+  {
+    "id": "WRI1070797",
+    "name": "Huaneng Haimen power station",
+    "lat": 23.1899,
+    "lng": 116.6553,
+    "capacityMw": 4144,
+    "fuelType": "Coal",
+    "country": "China"
+  },
+  {
+    "id": "WRI1000125",
+    "name": "Kendal power station",
+    "lat": -26.088,
+    "lng": 28.9689,
+    "capacityMw": 4116,
+    "fuelType": "Coal",
+    "country": "South Africa"
+  },
+  {
+    "id": "WRI1000129",
+    "name": "Majuba power station",
+    "lat": -27.0955,
+    "lng": 29.7706,
+    "capacityMw": 4110,
+    "fuelType": "Coal",
+    "country": "South Africa"
+  },
+  {
+    "id": "WRI1070187",
+    "name": "Castle Peak power station",
+    "lat": 22.376,
+    "lng": 113.9214,
+    "capacityMw": 4108,
+    "fuelType": "Coal",
+    "country": "China"
+  },
+  {
+    "id": "WRI1061025",
+    "name": "Qinshan 2",
+    "lat": 30.433,
+    "lng": 120.9501,
+    "capacityMw": 4101,
+    "fuelType": "Nuclear",
+    "country": "China"
+  },
+  {
+    "id": "WRI1000637",
+    "name": "Hekinan power station",
+    "lat": 34.8352,
+    "lng": 136.9609,
+    "capacityMw": 4100,
+    "fuelType": "Coal",
+    "country": "Japan"
+  },
+  {
+    "id": "WRI1030656",
+    "name": "Hajr for Electricity Production Co. Station",
+    "lat": 25.83,
+    "lng": 50.132,
+    "capacityMw": 4098,
+    "fuelType": "Gas",
+    "country": "Saudi Arabia"
+  },
+  {
+    "id": "WRI1061024",
+    "name": "Ningde",
+    "lat": 27.0446,
+    "lng": 120.2855,
+    "capacityMw": 4072,
+    "fuelType": "Nuclear",
+    "country": "China"
+  },
+  {
+    "id": "USA0003470",
+    "name": "W A Parish",
+    "lat": 29.4828,
+    "lng": -95.6311,
+    "capacityMw": 4008.4,
+    "fuelType": "Coal",
+    "country": "United States of America"
+  },
+  {
+    "id": "WRI1061021",
+    "name": "Fuqing",
+    "lat": 25.4426,
+    "lng": 119.444,
+    "capacityMw": 4000,
+    "fuelType": "Nuclear",
+    "country": "China"
+  },
+  {
+    "id": "WRI1070626",
+    "name": "Guodian Taizhou power station",
+    "lat": 32.1872,
+    "lng": 119.9145,
+    "capacityMw": 4000,
+    "fuelType": "Coal",
+    "country": "China"
+  },
+  {
+    "id": "WRI1061027",
+    "name": "Yangjiang",
+    "lat": 21.71,
+    "lng": 112.26,
+    "capacityMw": 4000,
+    "fuelType": "Nuclear",
+    "country": "China"
+  },
+  {
+    "id": "IND0000279",
+    "name": "MUNDRA UMPP",
+    "lat": 22.8158,
+    "lng": 69.5281,
+    "capacityMw": 4000,
+    "fuelType": "Coal",
+    "country": "India"
+  },
+  {
+    "id": "WRI1000286",
+    "name": "Ekibastuz-1 power station",
+    "lat": 51.888,
+    "lng": 75.377,
+    "capacityMw": 4000,
+    "fuelType": "Coal",
+    "country": "Kazakhstan"
+  },
+  {
+    "id": "WRI1023915",
+    "name": "Balakovo NPP",
+    "lat": 52.0928,
+    "lng": 47.9539,
+    "capacityMw": 4000,
+    "fuelType": "Nuclear",
+    "country": "Russia"
+  },
+  {
+    "id": "WRI1003717",
+    "name": "Kalinn NPP",
+    "lat": 57.905,
+    "lng": 35.0614,
+    "capacityMw": 4000,
+    "fuelType": "Nuclear",
+    "country": "Russia"
+  },
+  {
+    "id": "WRI1003744",
+    "name": "Kursk",
+    "lat": 51.675,
+    "lng": 35.6056,
+    "capacityMw": 4000,
+    "fuelType": "Nuclear",
+    "country": "Russia"
+  },
+  {
+    "id": "WRI1003749",
+    "name": "Leningrad NPP",
+    "lat": 59.8528,
+    "lng": 29.0486,
+    "capacityMw": 4000,
+    "fuelType": "Nuclear",
+    "country": "Russia"
+  },
+  {
+    "id": "WRI1003791",
+    "name": "Rostov NPP",
+    "lat": 47.5993,
+    "lng": 42.3717,
+    "capacityMw": 4000,
+    "fuelType": "Nuclear",
+    "country": "Russia"
+  },
+  {
+    "id": "WRI1000191",
+    "name": "Boryeong (poryang)",
+    "lat": 36.402,
+    "lng": 126.49,
+    "capacityMw": 4000,
+    "fuelType": "Coal",
+    "country": "South Korea"
+  },
+  {
+    "id": "WRI1000208",
+    "name": "Dangjin",
+    "lat": 37.0543,
+    "lng": 126.5133,
+    "capacityMw": 4000,
+    "fuelType": "Coal",
+    "country": "South Korea"
+  },
+  {
+    "id": "WRI1000202",
+    "name": "Hadong",
+    "lat": 34.9512,
+    "lng": 127.8213,
+    "capacityMw": 4000,
+    "fuelType": "Coal",
+    "country": "South Korea"
+  },
+  {
+    "id": "WRI1000196",
+    "name": "Taean",
+    "lat": 36.904,
+    "lng": 126.233,
+    "capacityMw": 4000,
+    "fuelType": "Coal",
+    "country": "South Korea"
+  },
+  {
+    "id": "WRI1070449",
+    "name": "Datong power station",
+    "lat": 40.0279,
+    "lng": 113.2933,
+    "capacityMw": 3990,
+    "fuelType": "Coal",
+    "country": "China"
+  },
+  {
+    "id": "WRI1000130",
+    "name": "Matimba power station",
+    "lat": -23.6678,
+    "lng": 27.6128,
+    "capacityMw": 3990,
+    "fuelType": "Coal",
+    "country": "South Africa"
+  },
+  {
+    "id": "WRI1070089",
+    "name": "Guangdong Shajiao power complex",
+    "lat": 22.7489,
+    "lng": 113.6807,
+    "capacityMw": 3970,
+    "fuelType": "Coal",
+    "country": "China"
+  },
+  {
+    "id": "WRI1000638",
+    "name": "Chita",
+    "lat": 34.9867,
+    "lng": 136.8436,
+    "capacityMw": 3966,
+    "fuelType": "Oil",
+    "country": "Japan"
+  },
+  {
+    "id": "WRI1070158",
+    "name": "Ligang power station",
+    "lat": 31.9403,
+    "lng": 120.0764,
+    "capacityMw": 3960,
+    "fuelType": "Coal",
+    "country": "China"
+  },
+  {
+    "id": "WRI1070716",
+    "name": "Xinyuan Aluminum power station",
+    "lat": 36.6148,
+    "lng": 116.2194,
+    "capacityMw": 3960,
+    "fuelType": "Coal",
+    "country": "China"
+  },
+  {
+    "id": "IND0000395",
+    "name": "SASAN UMPP",
+    "lat": 23.9784,
+    "lng": 82.6275,
+    "capacityMw": 3960,
+    "fuelType": "Coal",
+    "country": "India"
+  },
+  {
+    "id": "WRI1002097",
+    "name": "Ringhals",
+    "lat": 57.2574,
+    "lng": 12.1087,
+    "capacityMw": 3932,
+    "fuelType": "Nuclear",
+    "country": "Sweden"
+  },
+  {
+    "id": "WRI1061023",
+    "name": "Ling Ao",
+    "lat": 22.6,
+    "lng": 114.55,
+    "capacityMw": 3914,
+    "fuelType": "Nuclear",
+    "country": "China"
+  },
+  {
+    "id": "WRI1030694",
+    "name": "QURAYYAH- CC",
+    "lat": 25.86,
+    "lng": 50.118,
+    "capacityMw": 3846,
+    "fuelType": "Gas",
+    "country": "Saudi Arabia"
+  },
+  {
+    "id": "WRI1003846",
+    "name": "Ust Illminsk (HPP)",
+    "lat": 57.9683,
+    "lng": 102.6958,
+    "capacityMw": 3840,
+    "fuelType": "Hydro",
+    "country": "Russia"
+  },
+  {
+    "id": "WRI1070164",
+    "name": "Shidongkou power station",
+    "lat": 31.4651,
+    "lng": 121.4048,
+    "capacityMw": 3820,
+    "fuelType": "Coal",
+    "country": "China"
+  },
+  {
+    "id": "WRI1003790",
+    "name": "Reftinskaya GRES",
+    "lat": 57.1067,
+    "lng": 61.7117,
+    "capacityMw": 3800,
+    "fuelType": "Coal",
+    "country": "Russia"
+  },
+  {
+    "id": "WRI1070527",
+    "name": "Suizhong power station",
+    "lat": 40.0793,
+    "lng": 120.0089,
+    "capacityMw": 3760,
+    "fuelType": "Coal",
+    "country": "China"
+  },
+  {
+    "id": "BRA0029736",
+    "name": "Jirau",
+    "lat": -9.2664,
+    "lng": -64.6478,
+    "capacityMw": 3750,
+    "fuelType": "Hydro",
+    "country": "Brazil"
+  },
+  {
+    "id": "CAN0002043",
+    "name": "Darlington",
+    "lat": 43.8697,
+    "lng": -78.7239,
+    "capacityMw": 3740,
+    "fuelType": "Nuclear",
+    "country": "Canada"
+  },
+  {
+    "id": "WRI1070661",
+    "name": "Huaneng Shangdu power station",
+    "lat": 42.2237,
+    "lng": 116.0293,
+    "capacityMw": 3720,
+    "fuelType": "Coal",
+    "country": "China"
+  },
+  {
+    "id": "WRI1000128",
+    "name": "Lethabo power station",
+    "lat": -26.7403,
+    "lng": 27.975,
+    "capacityMw": 3708,
+    "fuelType": "Coal",
+    "country": "South Africa"
+  },
+  {
+    "id": "WRI1002716",
+    "name": "CRUAS",
+    "lat": 44.6325,
+    "lng": 4.7546,
+    "capacityMw": 3660,
+    "fuelType": "Nuclear",
+    "country": "France"
+  },
+  {
+    "id": "WRI1002782",
+    "name": "TRICASTIN 1",
+    "lat": 44.3311,
+    "lng": 4.7311,
+    "capacityMw": 3660,
+    "fuelType": "Nuclear",
+    "country": "France"
+  },
+  {
+    "id": "WRI1000135",
+    "name": "Tutuka power station",
+    "lat": -26.7767,
+    "lng": 29.3527,
+    "capacityMw": 3654,
+    "fuelType": "Coal",
+    "country": "South Africa"
+  },
+  {
+    "id": "WRI1000157",
+    "name": "Ratchaburi (RATCHGEN)",
+    "lat": 13.5979,
+    "lng": 99.8841,
+    "capacityMw": 3645,
+    "fuelType": "Gas",
+    "country": "Thailand"
+  },
+  {
+    "id": "WRI1070286",
+    "name": "Wujiaqu power station",
+    "lat": 44.2686,
+    "lng": 87.6881,
+    "capacityMw": 3640,
+    "fuelType": "Coal",
+    "country": "China"
+  },
+  {
+    "id": "WRI1002694",
+    "name": "BLAYAIS",
+    "lat": 45.256,
+    "lng": -0.6932,
+    "capacityMw": 3640,
+    "fuelType": "Nuclear",
+    "country": "France"
+  },
+  {
+    "id": "WRI1002706",
+    "name": "CHINON",
+    "lat": 47.2254,
+    "lng": 0.1656,
+    "capacityMw": 3620,
+    "fuelType": "Nuclear",
+    "country": "France"
+  },
+  {
+    "id": "WRI1000680",
+    "name": "Hamaoka",
+    "lat": 34.6235,
+    "lng": 138.1421,
+    "capacityMw": 3617,
+    "fuelType": "Nuclear",
+    "country": "Japan"
+  },
+  {
+    "id": "WRI1030690",
+    "name": "Riyadh 9",
+    "lat": 24.95,
+    "lng": 47.065,
+    "capacityMw": 3616.600000000002,
+    "fuelType": "Oil",
+    "country": "Saudi Arabia"
+  },
+  {
+    "id": "WRI1000462",
+    "name": "Jinping I",
+    "lat": 28.1823,
+    "lng": 101.6316,
+    "capacityMw": 3600,
+    "fuelType": "Hydro",
+    "country": "China"
+  },
+  {
+    "id": "WRI1000625",
+    "name": "Anegasaki",
+    "lat": 35.4845,
+    "lng": 140.0172,
+    "capacityMw": 3600,
+    "fuelType": "Oil",
+    "country": "Japan"
+  },
+  {
+    "id": "WRI1000624",
+    "name": "Sodegaura",
+    "lat": 35.4619,
+    "lng": 139.977,
+    "capacityMw": 3600,
+    "fuelType": "Gas",
+    "country": "Japan"
+  },
+  {
+    "id": "WRI1003742",
+    "name": "Krostromskaya",
+    "lat": 57.4596,
+    "lng": 41.1741,
+    "capacityMw": 3600,
+    "fuelType": "Gas",
+    "country": "Russia"
+  },
+  {
+    "id": "WRI1000119",
+    "name": "Duvha power station",
+    "lat": -25.9595,
+    "lng": 29.3409,
+    "capacityMw": 3600,
+    "fuelType": "Coal",
+    "country": "South Africa"
+  },
+  {
+    "id": "WRI1000131",
+    "name": "Matla power station",
+    "lat": -26.2804,
+    "lng": 29.1423,
+    "capacityMw": 3600,
+    "fuelType": "Coal",
+    "country": "South Africa"
+  },
+  {
+    "id": "WRI1005107",
+    "name": "Vuglegirska power station",
+    "lat": 48.4652,
+    "lng": 38.2027,
+    "capacityMw": 3600,
+    "fuelType": "Coal",
+    "country": "Ukraine"
+  },
+  {
+    "id": "WRI1002701",
+    "name": "BUGEY",
+    "lat": 45.7973,
+    "lng": 5.2706,
+    "capacityMw": 3580,
+    "fuelType": "Nuclear",
+    "country": "France"
+  },
+  {
+    "id": "BRA0029707",
+    "name": "Santo Antônio",
+    "lat": -8.8011,
+    "lng": -63.9497,
+    "capacityMw": 3568,
+    "fuelType": "Hydro",
+    "country": "Brazil"
+  },
+  {
+    "id": "USA0006257",
+    "name": "Scherer",
+    "lat": 33.0606,
+    "lng": -83.8075,
+    "capacityMw": 3564,
+    "fuelType": "Coal",
+    "country": "United States of America"
+  },
+  {
+    "id": "WRI1002720",
+    "name": "DAMPIERRE",
+    "lat": 47.7321,
+    "lng": 2.5185,
+    "capacityMw": 3560,
+    "fuelType": "Nuclear",
+    "country": "France"
+  },
+  {
+    "id": "USA0000703",
+    "name": "Bowen",
+    "lat": 34.1256,
+    "lng": -84.9222,
+    "capacityMw": 3498.6,
+    "fuelType": "Coal",
+    "country": "United States of America"
+  },
+  {
+    "id": "USA0000046",
+    "name": "Browns Ferry",
+    "lat": 34.7042,
+    "lng": -87.1189,
+    "capacityMw": 3494,
+    "fuelType": "Nuclear",
+    "country": "United States of America"
+  },
+  {
+    "id": "WRI1000687",
+    "name": "Genkai",
+    "lat": 33.5152,
+    "lng": 129.836,
+    "capacityMw": 3478,
+    "fuelType": "Nuclear",
+    "country": "Japan"
+  },
+  {
+    "id": "WRI1001657",
+    "name": "Tarbela",
+    "lat": 34.0889,
+    "lng": 72.6861,
+    "capacityMw": 3478,
+    "fuelType": "Hydro",
+    "country": "Pakistan"
+  },
+  {
+    "id": "USA0000628",
+    "name": "Crystal River",
+    "lat": 28.9656,
+    "lng": -82.6977,
+    "capacityMw": 3449,
+    "fuelType": "Gas",
+    "country": "United States of America"
+  },
+  {
+    "id": "WRI1002912",
+    "name": "MONTALTO (Alessandro Volta)",
+    "lat": 42.3572,
+    "lng": 11.5373,
+    "capacityMw": 3446,
+    "fuelType": "Gas",
+    "country": "Italy"
+  },
+  {
+    "id": "BRA0001120",
+    "name": "Ilha Solteira",
+    "lat": -20.3822,
+    "lng": -51.3636,
+    "capacityMw": 3444,
+    "fuelType": "Hydro",
+    "country": "Brazil"
+  },
+  {
+    "id": "WRI1005979",
+    "name": "Niederaussem power station",
+    "lat": 50.993,
+    "lng": 6.6685,
+    "capacityMw": 3430,
+    "fuelType": "Coal",
+    "country": "Germany"
+  },
+  {
+    "id": "WRI1070392",
+    "name": "Jiangsu Nantong power station",
+    "lat": 32.0321,
+    "lng": 120.7692,
+    "capacityMw": 3404,
+    "fuelType": "Coal",
+    "country": "China"
+  },
+  {
+    "id": "WRI1070381",
+    "name": "Huaneng Yimin power station",
+    "lat": 48.5497,
+    "lng": 119.7739,
+    "capacityMw": 3400,
+    "fuelType": "Coal",
+    "country": "China"
+  },
+  {
+    "id": "WRI1000982",
+    "name": "PLTU Suralaya",
+    "lat": -5.892,
+    "lng": 106.03,
+    "capacityMw": 3400,
+    "fuelType": "Coal",
+    "country": "Indonesia"
+  },
+  {
+    "id": "WRI1000683",
+    "name": "Takahama",
+    "lat": 35.5223,
+    "lng": 135.5036,
+    "capacityMw": 3392,
+    "fuelType": "Nuclear",
+    "country": "Japan"
+  },
+  {
+    "id": "CAN0002031",
+    "name": "Bruce B",
+    "lat": 44.319,
+    "lng": -81.6027,
+    "capacityMw": 3390,
+    "fuelType": "Nuclear",
+    "country": "Canada"
+  },
+  {
+    "id": "WRI1003784",
+    "name": "Permskaya",
+    "lat": 58.4959,
+    "lng": 56.3471,
+    "capacityMw": 3363,
+    "fuelType": "Gas",
+    "country": "Russia"
+  },
+  {
+    "id": "WRI1070777",
+    "name": "SDIC Qinzhou power station",
+    "lat": 21.7012,
+    "lng": 108.625,
+    "capacityMw": 3360,
+    "fuelType": "Coal",
+    "country": "China"
+  },
+  {
+    "id": "WRI1070028",
+    "name": "Xuzhou Pengcheng power station",
+    "lat": 34.3781,
+    "lng": 117.1763,
+    "capacityMw": 3340,
+    "fuelType": "Coal",
+    "country": "China"
+  },
+  {
+    "id": "WRI1000214",
+    "name": "Shin-Kori",
+    "lat": 35.3271,
+    "lng": 129.3017,
+    "capacityMw": 3340,
+    "fuelType": "Nuclear",
+    "country": "South Korea"
+  },
+  {
+    "id": "USA0006113",
+    "name": "Gibson",
+    "lat": 38.3722,
+    "lng": -87.7658,
+    "capacityMw": 3339.5,
+    "fuelType": "Coal",
+    "country": "United States of America"
+  },
+  {
+    "id": "BRA0030354",
+    "name": "Belo Monte",
+    "lat": -3.1264,
+    "lng": -51.775,
+    "capacityMw": 3327.45544,
+    "fuelType": "Hydro",
+    "country": "Brazil"
+  },
+  {
+    "id": "WRI1000626",
+    "name": "Yokohama",
+    "lat": 35.4768,
+    "lng": 139.679,
+    "capacityMw": 3325,
+    "fuelType": "Oil",
+    "country": "Japan"
+  },
+  {
+    "id": "WRI1070281",
+    "name": "CPI Changshu-1 power station",
+    "lat": 31.7563,
+    "lng": 120.9731,
+    "capacityMw": 3320,
+    "fuelType": "Coal",
+    "country": "China"
+  },
+  {
+    "id": "WRI1070809",
+    "name": "Huadian Ningxia Lingwu power station",
+    "lat": 38.1483,
+    "lng": 106.3463,
+    "capacityMw": 3320,
+    "fuelType": "Coal",
+    "country": "China"
+  },
+  {
+    "id": "WRI1000463",
+    "name": "Ertan",
+    "lat": 26.82,
+    "lng": 101.78,
+    "capacityMw": 3300,
+    "fuelType": "Hydro",
+    "country": "China"
+  },
+  {
+    "id": "WRI1070345",
+    "name": "Yangcheng power station",
+    "lat": 35.467,
+    "lng": 112.5739,
+    "capacityMw": 3300,
+    "fuelType": "Coal",
+    "country": "China"
+  },
+  {
+    "id": "IND0000457",
+    "name": "TIRORA TPP",
+    "lat": 21.4129,
+    "lng": 79.9671,
+    "capacityMw": 3300,
+    "fuelType": "Coal",
+    "country": "India"
+  },
+  {
+    "id": "USA0001733",
+    "name": "Monroe (MI)",
+    "lat": 41.8906,
+    "lng": -83.3464,
+    "capacityMw": 3293.0999999999995,
+    "fuelType": "Coal",
+    "country": "United States of America"
+  },
+  {
+    "id": "WRI1070276",
+    "name": "Hanchuan power station",
+    "lat": 30.6565,
+    "lng": 113.9173,
+    "capacityMw": 3260,
+    "fuelType": "Coal",
+    "country": "China"
+  },
+  {
+    "id": "WRI1070234",
+    "name": "Zhangjiagang Shazhou power station",
+    "lat": 31.989,
+    "lng": 120.6884,
+    "capacityMw": 3260,
+    "fuelType": "Coal",
+    "country": "China"
+  },
+  {
+    "id": "WRI1000254",
+    "name": "Tanjung Bin power station",
+    "lat": 1.334,
+    "lng": 103.5422,
+    "capacityMw": 3244,
+    "fuelType": "Coal",
+    "country": "Malaysia"
+  },
+  {
+    "id": "WRI1000186",
+    "name": "Samcheonpo",
+    "lat": 34.9103,
+    "lng": 128.1085,
+    "capacityMw": 3240,
+    "fuelType": "Coal",
+    "country": "South Korea"
+  },
+  {
+    "id": "WRI1002098",
+    "name": "Forsmark",
+    "lat": 60.4028,
+    "lng": 18.1744,
+    "capacityMw": 3227,
+    "fuelType": "Nuclear",
+    "country": "Sweden"
+  },
+  {
+    "id": "CAN0002030",
+    "name": "Bruce A",
+    "lat": 44.3391,
+    "lng": -81.5747,
+    "capacityMw": 3220,
+    "fuelType": "Nuclear",
+    "country": "Canada"
+  },
+  {
+    "id": "WRI1070152",
+    "name": "Chaozhou Sanbaimen power station",
+    "lat": 23.5655,
+    "lng": 117.0973,
+    "capacityMw": 3200,
+    "fuelType": "Coal",
+    "country": "China"
+  },
+  {
+    "id": "WRI1070072",
+    "name": "Fujian Hongshan power station",
+    "lat": 24.7277,
+    "lng": 118.7497,
+    "capacityMw": 3200,
+    "fuelType": "Coal",
+    "country": "China"
+  },
+  {
+    "id": "WRI1070022",
+    "name": "Guangdong Huilai power station",
+    "lat": 23.0056,
+    "lng": 116.5468,
+    "capacityMw": 3200,
+    "fuelType": "Coal",
+    "country": "China"
+  },
+  {
+    "id": "WRI1000464",
+    "name": "Gezhouba",
+    "lat": 30.7397,
+    "lng": 111.2695,
+    "capacityMw": 3190,
+    "fuelType": "Hydro",
+    "country": "China"
+  },
+  {
+    "id": "WRI1070038",
+    "name": "Dalate power station",
+    "lat": 40.367,
+    "lng": 109.997,
+    "capacityMw": 3180,
+    "fuelType": "Coal",
+    "country": "China"
+  },
+  {
+    "id": "BRA0027053",
+    "name": "Xingó",
+    "lat": -9.6209,
+    "lng": -37.7924,
+    "capacityMw": 3162,
+    "fuelType": "Hydro",
+    "country": "Brazil"
+  },
+  {
+    "id": "WRI1030682",
+    "name": "Riyadh 10",
+    "lat": 24.41,
+    "lng": 47.013,
+    "capacityMw": 3160.6099999999983,
+    "fuelType": "Oil",
+    "country": "Saudi Arabia"
+  },
+  {
+    "id": "WRI1000213",
+    "name": "Kori",
+    "lat": 35.3199,
+    "lng": 129.2948,
+    "capacityMw": 3137,
+    "fuelType": "Nuclear",
+    "country": "South Korea"
+  },
+  {
+    "id": "WRI1000639",
+    "name": "Shin Nagoya",
+    "lat": 35.0645,
+    "lng": 136.8767,
+    "capacityMw": 3058,
+    "fuelType": "Gas",
+    "country": "Japan"
+  },
+  {
+    "id": "WRI1000195",
+    "name": "Incheon",
+    "lat": 37.5111,
+    "lng": 126.6078,
+    "capacityMw": 3052,
+    "fuelType": "Gas",
+    "country": "South Korea"
+  },
+  {
+    "id": "WRI1000349",
+    "name": "Nurek",
+    "lat": 38.3717,
+    "lng": 69.3481,
+    "capacityMw": 3015,
+    "fuelType": "Hydro",
+    "country": "Tajikistan"
+  },
+  {
+    "id": "WRI1000465",
+    "name": "Gou Pi Tan",
+    "lat": 27.3744,
+    "lng": 107.633,
+    "capacityMw": 3000,
+    "fuelType": "Hydro",
+    "country": "China"
+  },
+  {
+    "id": "WRI1000466",
+    "name": "Guanyinyan",
+    "lat": 26.52,
+    "lng": 101.44,
+    "capacityMw": 3000,
+    "fuelType": "Hydro",
+    "country": "China"
+  },
+  {
+    "id": "WRI1070607",
+    "name": "Tianjin Beijiang power station",
+    "lat": 39.2193,
+    "lng": 117.9293,
+    "capacityMw": 3000,
+    "fuelType": "Coal",
+    "country": "China"
+  },
+  {
+    "id": "WRI1002707",
+    "name": "CHOOZ",
+    "lat": 50.09,
+    "lng": 4.7894,
+    "capacityMw": 3000,
+    "fuelType": "Nuclear",
+    "country": "France"
+  },
+  {
+    "id": "IND0000375",
+    "name": "RIHAND",
+    "lat": 24.027,
+    "lng": 82.7915,
+    "capacityMw": 3000,
+    "fuelType": "Coal",
+    "country": "India"
+  },
+  {
+    "id": "IND0000439",
+    "name": "TALCHER STPS",
+    "lat": 21.0966,
+    "lng": 85.074,
+    "capacityMw": 3000,
+    "fuelType": "Coal",
+    "country": "India"
+  },
+  {
+    "id": "WRI1003812",
+    "name": "Smolensk",
+    "lat": 54.1647,
+    "lng": 33.2367,
+    "capacityMw": 3000,
+    "fuelType": "Nuclear",
+    "country": "Russia"
+  },
+  {
+    "id": "WRI1000127",
+    "name": "Kriel power station",
+    "lat": -26.254,
+    "lng": 29.1801,
+    "capacityMw": 3000,
+    "fuelType": "Coal",
+    "country": "South Africa"
+  },
+  {
+    "id": "WRI1000209",
+    "name": "Ulsan",
+    "lat": 35.4754,
+    "lng": 129.3812,
+    "capacityMw": 3000,
+    "fuelType": "Oil",
+    "country": "South Korea"
+  },
+  {
+    "id": "WRI1005113",
+    "name": "South Ukraine",
+    "lat": 47.812,
+    "lng": 31.22,
+    "capacityMw": 3000,
+    "fuelType": "Nuclear",
+    "country": "Ukraine"
+  },
+  {
+    "id": "WRI1000138",
+    "name": "Syrdarya",
+    "lat": 40.2287,
+    "lng": 69.1005,
+    "capacityMw": 3000,
+    "fuelType": "Gas",
+    "country": "Uzbekistan"
+  },
+  {
+    "id": "WRI1003673",
+    "name": "Boguchanskaya HPP",
+    "lat": 58.6944,
+    "lng": 99.1489,
+    "capacityMw": 2997,
+    "fuelType": "Hydro",
+    "country": "Russia"
+  },
+  {
+    "id": "WRI1070756",
+    "name": "Jianbi power station",
+    "lat": 32.1779,
+    "lng": 119.5755,
+    "capacityMw": 2990,
+    "fuelType": "Coal",
+    "country": "China"
+  },
+  {
+    "id": "WRI1002708",
+    "name": "CIVAUX",
+    "lat": 46.4563,
+    "lng": 0.6548,
+    "capacityMw": 2990,
+    "fuelType": "Nuclear",
+    "country": "France"
+  },
+  {
+    "id": "IND0000417",
+    "name": "SIPAT STPS",
+    "lat": 22.13,
+    "lng": 82.293,
+    "capacityMw": 2980,
+    "fuelType": "Coal",
+    "country": "India"
+  },
+  {
+    "id": "USA0006042",
+    "name": "Manatee",
+    "lat": 27.6058,
+    "lng": -82.3456,
+    "capacityMw": 2951.1999999999994,
+    "fuelType": "Oil",
+    "country": "United States of America"
+  },
+  {
+    "id": "WRI1030677",
+    "name": "MARAFIQ IWPP (1)",
+    "lat": 26.9,
+    "lng": 49.769,
+    "capacityMw": 2941.2999999999997,
+    "fuelType": "Gas",
+    "country": "Saudi Arabia"
+  },
+  {
+    "id": "USA0003935",
+    "name": "John E Amos",
+    "lat": 38.4731,
+    "lng": -81.8233,
+    "capacityMw": 2932.6,
+    "fuelType": "Coal",
+    "country": "United States of America"
+  },
+  {
+    "id": "WRI1018635",
+    "name": "Antonio Jose de Sucre (Macagua)",
+    "lat": 8.3039,
+    "lng": -62.6677,
+    "capacityMw": 2930,
+    "fuelType": "Hydro",
+    "country": "Venezuela"
+  },
+  {
+    "id": "IND0000076",
+    "name": "CHANDRAPUR_Coal",
+    "lat": 20.0063,
+    "lng": 79.29,
+    "capacityMw": 2920,
+    "fuelType": "Coal",
+    "country": "India"
+  },
+  {
+    "id": "WRI1002223",
+    "name": "DOEL 4",
+    "lat": 51.3254,
+    "lng": 4.2597,
+    "capacityMw": 2910,
+    "fuelType": "Nuclear",
+    "country": "Belgium"
+  },
+  {
+    "id": "WRI1070676",
+    "name": "Datang Sanmenxia power station",
+    "lat": 34.6847,
+    "lng": 111.0274,
+    "capacityMw": 2900,
+    "fuelType": "Coal",
+    "country": "China"
+  },
+  {
+    "id": "WRI1030662",
+    "name": "JEDDAH SOUTH",
+    "lat": 21.21,
+    "lng": 39.177,
+    "capacityMw": 2892,
+    "fuelType": "Oil",
+    "country": "Saudi Arabia"
+  },
+  {
+    "id": "WRI1000627",
+    "name": "Chiba",
+    "lat": 35.5648,
+    "lng": 140.1053,
+    "capacityMw": 2880,
+    "fuelType": "Gas",
+    "country": "Japan"
+  },
+  {
+    "id": "USA0003166",
+    "name": "Peach Bottom",
+    "lat": 39.7589,
+    "lng": -76.2687,
+    "capacityMw": 2876.4,
+    "fuelType": "Nuclear",
+    "country": "United States of America"
+  },
+  {
+    "id": "USA0006167",
+    "name": "Bath County",
+    "lat": 38.2089,
+    "lng": -79.8,
+    "capacityMw": 2862,
+    "fuelType": "Hydro",
+    "country": "United States of America"
+  },
+  {
+    "id": "USA0000621",
+    "name": "Turkey Point",
+    "lat": 25.4356,
+    "lng": -80.3308,
+    "capacityMw": 2861.2,
+    "fuelType": "Nuclear",
+    "country": "United States of America"
+  },
+  {
+    "id": "USA0000710",
+    "name": "Jack McDonough",
+    "lat": 33.8239,
+    "lng": -84.4758,
+    "capacityMw": 2848.4000000000005,
+    "fuelType": "Gas",
+    "country": "United States of America"
+  },
+  {
+    "id": "WRI1005112",
+    "name": "Rivne (Rouno)",
+    "lat": 51.3245,
+    "lng": 25.8974,
+    "capacityMw": 2835,
+    "fuelType": "Nuclear",
+    "country": "Ukraine"
+  },
+  {
+    "id": "WRI1005101",
+    "name": "Zaporizhia power station",
+    "lat": 47.5089,
+    "lng": 34.6253,
+    "capacityMw": 2825,
+    "fuelType": "Coal",
+    "country": "Ukraine"
+  },
+  {
+    "id": "USA0006002",
+    "name": "James H Miller Jr",
+    "lat": 33.6319,
+    "lng": -87.0597,
+    "capacityMw": 2822,
+    "fuelType": "Coal",
+    "country": "United States of America"
+  },
+  {
+    "id": "GEODB0005331",
+    "name": "Senoko I-VII CCGT Power Plants Singapore",
+    "lat": 1.4655,
+    "lng": 103.7996,
+    "capacityMw": 2807,
+    "fuelType": "Gas",
+    "country": "Singapore"
+  },
+  {
+    "id": "WRI1000467",
+    "name": "Jinanqiao",
+    "lat": 26.81,
+    "lng": 100.45,
+    "capacityMw": 2800,
+    "fuelType": "Hydro",
+    "country": "China"
+  },
+  {
+    "id": "WRI1008128",
+    "name": "Damavand C.C.",
+    "lat": 35.4156,
+    "lng": 51.851,
+    "capacityMw": 2800,
+    "fuelType": "Gas",
+    "country": "Iran"
+  },
+  {
+    "id": "WRI1030726",
+    "name": "RABIGH-2",
+    "lat": 22.67,
+    "lng": 39.037,
+    "capacityMw": 2800,
+    "fuelType": "Oil",
+    "country": "Saudi Arabia"
+  },
+  {
+    "id": "WRI1000215",
+    "name": "Wolsong",
+    "lat": 35.7111,
+    "lng": 129.4743,
+    "capacityMw": 2799,
+    "fuelType": "Nuclear",
+    "country": "South Korea"
+  },
+  {
+    "id": "WRI1018701",
+    "name": "Afşin Elbistan Termik Santrali",
+    "lat": 38.3537,
+    "lng": 36.981,
+    "capacityMw": 2795,
+    "fuelType": "Coal",
+    "country": "Turkey"
+  },
+  {
+    "id": "WRI1005906",
+    "name": "Janschwalde power station",
+    "lat": 51.8344,
+    "lng": 14.459,
+    "capacityMw": 2790,
+    "fuelType": "Coal",
+    "country": "Germany"
+  },
+  {
+    "id": "WRI1070079",
+    "name": "Meizhou Wan power station",
+    "lat": 25.1609,
+    "lng": 119.0334,
+    "capacityMw": 2786,
+    "fuelType": "Coal",
+    "country": "China"
+  },
+  {
+    "id": "CAN0002176",
+    "name": "La Grande-4",
+    "lat": 53.8864,
+    "lng": -73.466,
+    "capacityMw": 2779,
+    "fuelType": "Hydro",
+    "country": "Canada"
+  },
+  {
+    "id": "MEX0001765",
+    "name": "Plutarco Elías Calles (Petacalco)",
+    "lat": 17.9837,
+    "lng": -102.1154,
+    "capacityMw": 2778.4,
+    "fuelType": "Coal",
+    "country": "Mexico"
+  },
+  {
+    "id": "WRI1000103",
+    "name": "Kuriemat 2",
+    "lat": 29.2693,
+    "lng": 31.224,
+    "capacityMw": 2754,
+    "fuelType": "Gas",
+    "country": "Egypt"
+  },
+  {
+    "id": "CAN0002196",
+    "name": "Mica",
+    "lat": 52.0759,
+    "lng": -118.5705,
+    "capacityMw": 2746,
+    "fuelType": "Hydro",
+    "country": "Canada"
+  },
+  {
+    "id": "CAN0002146",
+    "name": "G.M. Shrum",
+    "lat": 56.0148,
+    "lng": -122.1957,
+    "capacityMw": 2730,
+    "fuelType": "Hydro",
+    "country": "Canada"
+  },
+  {
+    "id": "GEODB0042860",
+    "name": "Ras Laffan C (Ras Qartas) CCGT Power Plant Qatar",
+    "lat": 25.936,
+    "lng": 51.5235,
+    "capacityMw": 2730,
+    "fuelType": "Gas",
+    "country": "Qatar"
+  },
+  {
+    "id": "WRI1070074",
+    "name": "Huaneng Fuzhou power station",
+    "lat": 25.9909,
+    "lng": 119.4816,
+    "capacityMw": 2720,
+    "fuelType": "Coal",
+    "country": "China"
+  },
+  {
+    "id": "USA0006251",
+    "name": "South Texas Project",
+    "lat": 28.795,
+    "lng": -96.0481,
+    "capacityMw": 2708.6,
+    "fuelType": "Nuclear",
+    "country": "United States of America"
+  },
+  {
+    "id": "WRI1070733",
+    "name": "Henan Xinmi power station",
+    "lat": 34.5,
+    "lng": 113.5986,
+    "capacityMw": 2700,
+    "fuelType": "Coal",
+    "country": "China"
+  },
+  {
+    "id": "USA0000612",
+    "name": "Fort Myers",
+    "lat": 26.6967,
+    "lng": -81.7831,
+    "capacityMw": 2680.9,
+    "fuelType": "Gas",
+    "country": "United States of America"
+  },
+  {
+    "id": "WRI1019032",
+    "name": "Kozienice",
+    "lat": 51.6658,
+    "lng": 21.4647,
+    "capacityMw": 2673,
+    "fuelType": "Coal",
+    "country": "Poland"
+  },
+  {
+    "id": "WRI1003853",
+    "name": "Volzhskaya HPP",
+    "lat": 48.8244,
+    "lng": 44.6767,
+    "capacityMw": 2671,
+    "fuelType": "Hydro",
+    "country": "Russia"
+  },
+  {
+    "id": "WRI1002777",
+    "name": "ST ALBAN",
+    "lat": 45.4043,
+    "lng": 4.7554,
+    "capacityMw": 2670,
+    "fuelType": "Nuclear",
+    "country": "France"
+  },
+  {
+    "id": "USA0003265",
+    "name": "Oconee",
+    "lat": 34.7939,
+    "lng": -82.8986,
+    "capacityMw": 2666.7,
+    "fuelType": "Nuclear",
+    "country": "United States of America"
+  },
+  {
+    "id": "WRI1070125",
+    "name": "Huaneng Laiwu power station",
+    "lat": 36.1339,
+    "lng": 117.685,
+    "capacityMw": 2660,
+    "fuelType": "Coal",
+    "country": "China"
+  },
+  {
+    "id": "WRI1070004",
+    "name": "Xinhai power station",
+    "lat": 34.5782,
+    "lng": 119.1275,
+    "capacityMw": 2660,
+    "fuelType": "Coal",
+    "country": "China"
+  },
+  {
+    "id": "WRI1002728",
+    "name": "FLAMANVILLE",
+    "lat": 49.5366,
+    "lng": -1.8823,
+    "capacityMw": 2660,
+    "fuelType": "Nuclear",
+    "country": "France"
+  },
+  {
+    "id": "WRI1002754",
+    "name": "PENLY",
+    "lat": 49.9764,
+    "lng": 1.2107,
+    "capacityMw": 2660,
+    "fuelType": "Nuclear",
+    "country": "France"
+  },
+  {
+    "id": "WRI1070715",
+    "name": "Huaneng Dezhou power station",
+    "lat": 37.4493,
+    "lng": 116.2416,
+    "capacityMw": 2650,
+    "fuelType": "Coal",
+    "country": "China"
+  },
+  {
+    "id": "AUS0000265",
+    "name": "Bayswater",
+    "lat": -32.3953,
+    "lng": 150.9491,
+    "capacityMw": 2640,
+    "fuelType": "Coal",
+    "country": "Australia"
+  },
+  {
+    "id": "WRI1070690",
+    "name": "Huaneng Luohuang power station",
+    "lat": 29.3467,
+    "lng": 106.4339,
+    "capacityMw": 2640,
+    "fuelType": "Coal",
+    "country": "China"
+  },
+  {
+    "id": "WRI1070157",
+    "name": "Lusigang power station",
+    "lat": 32.0577,
+    "lng": 121.7267,
+    "capacityMw": 2640,
+    "fuelType": "Coal",
+    "country": "China"
+  },
+  {
+    "id": "WRI1070404",
+    "name": "Shenhua Anqing power station",
+    "lat": 30.5411,
+    "lng": 117.1717,
+    "capacityMw": 2640,
+    "fuelType": "Coal",
+    "country": "China"
+  },
+  {
+    "id": "WRI1075722",
+    "name": "Shenhua Guoneng Hami power station",
+    "lat": 42.4112,
+    "lng": 93.0092,
+    "capacityMw": 2640,
+    "fuelType": "Coal",
+    "country": "China"
+  },
+  {
+    "id": "WRI1070764",
+    "name": "WEnergy Maanshan Power Station",
+    "lat": 31.7375,
+    "lng": 118.4797,
+    "capacityMw": 2640,
+    "fuelType": "Coal",
+    "country": "China"
+  },
+  {
+    "id": "WRI1070045",
+    "name": "Weiqiao Huji power station",
+    "lat": 37.3588,
+    "lng": 117.7772,
+    "capacityMw": 2640,
+    "fuelType": "Coal",
+    "country": "China"
+  },
+  {
+    "id": "WRI1075753",
+    "name": "Weiqiao Zouping-1 power station",
+    "lat": 36.9107,
+    "lng": 117.7854,
+    "capacityMw": 2640,
+    "fuelType": "Coal",
+    "country": "China"
+  },
+  {
+    "id": "WRI1070291",
+    "name": "Weiqiao Zouping-6 power station",
+    "lat": 36.8979,
+    "lng": 117.7844,
+    "capacityMw": 2640,
+    "fuelType": "Coal",
+    "country": "China"
+  },
+  {
+    "id": "WRI1070717",
+    "name": "Weiqiao Zouping-7 power station",
+    "lat": 36.8972,
+    "lng": 117.8613,
+    "capacityMw": 2640,
+    "fuelType": "Coal",
+    "country": "China"
+  },
+  {
+    "id": "WRI1002855",
+    "name": "Brindisi Sud power station",
+    "lat": 40.5632,
+    "lng": 18.0318,
+    "capacityMw": 2640,
+    "fuelType": "Coal",
+    "country": "Italy"
+  },
+  {
+    "id": "WRI1002927",
+    "name": "PORTO TOLLE",
+    "lat": 44.9569,
+    "lng": 12.4883,
+    "capacityMw": 2640,
+    "fuelType": "Oil",
+    "country": "Italy"
+  },
+  {
+    "id": "IND0000013",
+    "name": "ANPARA",
+    "lat": 24.201,
+    "lng": 82.7891,
+    "capacityMw": 2630,
+    "fuelType": "Coal",
+    "country": "India"
+  },
+  {
+    "id": "WRI1002693",
+    "name": "BELLEVILLE",
+    "lat": 47.5103,
+    "lng": 2.875,
+    "capacityMw": 2620,
+    "fuelType": "Nuclear",
+    "country": "France"
+  },
+  {
+    "id": "WRI1002733",
+    "name": "GOLFECH",
+    "lat": 44.106,
+    "lng": 0.8443,
+    "capacityMw": 2620,
+    "fuelType": "Nuclear",
+    "country": "France"
+  },
+  {
+    "id": "WRI1002749",
+    "name": "NOGENT",
+    "lat": 48.5171,
+    "lng": 3.5181,
+    "capacityMw": 2620,
+    "fuelType": "Nuclear",
+    "country": "France"
+  },
+  {
+    "id": "WRI1002168",
+    "name": "Oskarshamn",
+    "lat": 57.413,
+    "lng": 16.6683,
+    "capacityMw": 2603,
+    "fuelType": "Nuclear",
+    "country": "Sweden"
+  },
+  {
+    "id": "WRI1061013",
+    "name": "Dagangshan",
+    "lat": 29.45,
+    "lng": 102.22,
+    "capacityMw": 2600,
+    "fuelType": "Hydro",
+    "country": "China"
+  },
+  {
+    "id": "WRI1070656",
+    "name": "Puqi Xianning power station",
+    "lat": 29.6653,
+    "lng": 113.8734,
+    "capacityMw": 2600,
+    "fuelType": "Coal",
+    "country": "China"
+  },
+  {
+    "id": "WRI1070048",
+    "name": "Tongling Wanneng power station",
+    "lat": 30.8818,
+    "lng": 117.7644,
+    "capacityMw": 2600,
+    "fuelType": "Coal",
+    "country": "China"
+  },
+  {
+    "id": "IND0000209",
+    "name": "KORBA STPS",
+    "lat": 22.3881,
+    "lng": 82.6858,
+    "capacityMw": 2600,
+    "fuelType": "Coal",
+    "country": "India"
+  },
+  {
+    "id": "IND0000353",
+    "name": "R_GUNDEM STPS",
+    "lat": 18.7572,
+    "lng": 79.456,
+    "capacityMw": 2600,
+    "fuelType": "Coal",
+    "country": "India"
+  },
+  {
+    "id": "USA0003399",
+    "name": "Cumberland (TN)",
+    "lat": 36.3903,
+    "lng": -87.6539,
+    "capacityMw": 2600,
+    "fuelType": "Coal",
+    "country": "United States of America"
+  },
+  {
+    "id": "USA0008102",
+    "name": "Gavin Power  LLC",
+    "lat": 38.9347,
+    "lng": -82.1158,
+    "capacityMw": 2600,
+    "fuelType": "Coal",
+    "country": "United States of America"
+  },
+  {
+    "id": "USA0006166",
+    "name": "Rockport",
+    "lat": 37.9256,
+    "lng": -87.0372,
+    "capacityMw": 2600,
+    "fuelType": "Coal",
+    "country": "United States of America"
+  },
+  {
+    "id": "WRI1003729",
+    "name": "Kirishskaya GRES",
+    "lat": 59.4892,
+    "lng": 32.0503,
+    "capacityMw": 2595,
+    "fuelType": "Gas",
+    "country": "Russia"
+  },
+  {
+    "id": "USA0006071",
+    "name": "Trimble County",
+    "lat": 38.5847,
+    "lng": -85.4117,
+    "capacityMw": 2594.1,
+    "fuelType": "Coal",
+    "country": "United States of America"
+  },
+  {
+    "id": "WRI1008361",
+    "name": "Orot Rabin",
+    "lat": 32.47,
+    "lng": 34.888,
+    "capacityMw": 2590,
+    "fuelType": "Coal",
+    "country": "Israel"
+  },
+  {
+    "id": "WRI1005616",
+    "name": "Boxberg power station",
+    "lat": 51.4163,
+    "lng": 14.5619,
+    "capacityMw": 2585,
+    "fuelType": "Coal",
+    "country": "Germany"
+  },
+  {
+    "id": "WRI1070834",
+    "name": "Fangchenggang Coal",
+    "lat": 21.5918,
+    "lng": 108.3947,
+    "capacityMw": 2580,
+    "fuelType": "Coal",
+    "country": "China"
+  },
+  {
+    "id": "WRI1070052",
+    "name": "Huainan Tianji power station",
+    "lat": 32.7456,
+    "lng": 116.8134,
+    "capacityMw": 2580,
+    "fuelType": "Coal",
+    "country": "China"
+  },
+  {
+    "id": "WRI1070668",
+    "name": "Pucheng power station",
+    "lat": 34.9783,
+    "lng": 109.8,
+    "capacityMw": 2580,
+    "fuelType": "Coal",
+    "country": "China"
+  },
+  {
+    "id": "WRI1005856",
+    "name": "Kernkraft Gundremmingen",
+    "lat": 48.515,
+    "lng": 10.4016,
+    "capacityMw": 2572,
+    "fuelType": "Nuclear",
+    "country": "Germany"
+  },
+  {
+    "id": "USA0000003",
+    "name": "Barry",
+    "lat": 31.0069,
+    "lng": -88.0103,
+    "capacityMw": 2569.4999999999995,
+    "fuelType": "Gas",
+    "country": "United States of America"
+  },
+  {
+    "id": "WRI1070623",
+    "name": "Zhangjiakou power station",
+    "lat": 40.6597,
+    "lng": 114.9439,
+    "capacityMw": 2560,
+    "fuelType": "Coal",
+    "country": "China"
+  },
+  {
+    "id": "USA0002712",
+    "name": "Roxboro",
+    "lat": 36.4833,
+    "lng": -79.0731,
+    "capacityMw": 2558.2,
+    "fuelType": "Coal",
+    "country": "United States of America"
+  },
+  {
+    "id": "USA0001571",
+    "name": "Chalk Point LLC",
+    "lat": 38.5444,
+    "lng": -76.6861,
+    "capacityMw": 2553,
+    "fuelType": "Gas",
+    "country": "United States of America"
+  },
+  {
+    "id": "USA0002500",
+    "name": "Ravenswood",
+    "lat": 40.7592,
+    "lng": -73.9461,
+    "capacityMw": 2551.0000000000005,
+    "fuelType": "Gas",
+    "country": "United States of America"
+  },
+  {
+    "id": "WRI1008690",
+    "name": "Doha West",
+    "lat": 29.3678,
+    "lng": 47.7865,
+    "capacityMw": 2543,
+    "fuelType": "Gas",
+    "country": "Kuwait"
+  },
+  {
+    "id": "WRI1070839",
+    "name": "Huaneng Shangan power station",
+    "lat": 38.057,
+    "lng": 114.1966,
+    "capacityMw": 2540,
+    "fuelType": "Coal",
+    "country": "China"
+  },
+  {
+    "id": "USA0007722",
+    "name": "Watts Bar Nuclear Plant",
+    "lat": 35.6021,
+    "lng": -84.7895,
+    "capacityMw": 2539.8,
+    "fuelType": "Nuclear",
+    "country": "United States of America"
+  },
+  {
+    "id": "USA0006103",
+    "name": "TalenEnergy Susquehanna",
+    "lat": 41.0919,
+    "lng": -76.1462,
+    "capacityMw": 2532,
+    "fuelType": "Nuclear",
+    "country": "United States of America"
+  },
+  {
+    "id": "WRI1061137",
+    "name": "Manuel Piar (Tocoma) Hydroelectric Power Plant Venezuela",
+    "lat": 7.8997,
+    "lng": -63.0322,
+    "capacityMw": 2530,
+    "fuelType": "Hydro",
+    "country": "Venezuela"
+  },
+  {
+    "id": "WRI1070282",
+    "name": "Huaneng Yueyang power station",
+    "lat": 29.4498,
+    "lng": 113.1623,
+    "capacityMw": 2524,
+    "fuelType": "Coal",
+    "country": "China"
+  },
+  {
+    "id": "WRI1070400",
+    "name": "Anhui Bengbu power station",
+    "lat": 32.7845,
+    "lng": 117.115,
+    "capacityMw": 2520,
+    "fuelType": "Coal",
+    "country": "China"
+  },
+  {
+    "id": "WRI1070585",
+    "name": "Daba power station",
+    "lat": 37.9897,
+    "lng": 105.9258,
+    "capacityMw": 2520,
+    "fuelType": "Coal",
+    "country": "China"
+  },
+  {
+    "id": "WRI1070685",
+    "name": "Datang Ningde power station",
+    "lat": 26.7575,
+    "lng": 119.7359,
+    "capacityMw": 2520,
+    "fuelType": "Coal",
+    "country": "China"
+  },
+  {
+    "id": "WRI1070478",
+    "name": "Dingzhou power station",
+    "lat": 38.5122,
+    "lng": 114.8434,
+    "capacityMw": 2520,
+    "fuelType": "Coal",
+    "country": "China"
+  },
+  {
+    "id": "WRI1070786",
+    "name": "Guodian Baoji-2 power station",
+    "lat": 34.498,
+    "lng": 107.2176,
+    "capacityMw": 2520,
+    "fuelType": "Coal",
+    "country": "China"
+  },
+  {
+    "id": "WRI1070402",
+    "name": "Huainan Fengtai power station",
+    "lat": 32.7579,
+    "lng": 116.6492,
+    "capacityMw": 2520,
+    "fuelType": "Coal",
+    "country": "China"
+  },
+  {
+    "id": "WRI1070056",
+    "name": "Huaneng Pingliang power station",
+    "lat": 35.5014,
+    "lng": 106.7871,
+    "capacityMw": 2520,
+    "fuelType": "Coal",
+    "country": "China"
+  },
+  {
+    "id": "WRI1070482",
+    "name": "Huanghua Cangzhou power station",
+    "lat": 38.3094,
+    "lng": 117.879,
+    "capacityMw": 2520,
+    "fuelType": "Coal",
+    "country": "China"
+  },
+  {
+    "id": "WRI1070084",
+    "name": "Shanwei Honghaiwan power station",
+    "lat": 22.7061,
+    "lng": 115.5543,
+    "capacityMw": 2520,
+    "fuelType": "Coal",
+    "country": "China"
+  },
+  {
+    "id": "WRI1070603",
+    "name": "Tieling power station",
+    "lat": 42.345,
+    "lng": 123.803,
+    "capacityMw": 2520,
+    "fuelType": "Coal",
+    "country": "China"
+  },
+  {
+    "id": "WRI1075743",
+    "name": "Tongmei Tashan power station",
+    "lat": 39.9792,
+    "lng": 113.1887,
+    "capacityMw": 2520,
+    "fuelType": "Coal",
+    "country": "China"
+  },
+  {
+    "id": "WRI1070300",
+    "name": "Yangxi Zhujiang power station",
+    "lat": 21.5426,
+    "lng": 111.6703,
+    "capacityMw": 2520,
+    "fuelType": "Coal",
+    "country": "China"
+  },
+  {
+    "id": "WRI1070644",
+    "name": "Zheneng Wenzhou power station",
+    "lat": 27.9963,
+    "lng": 120.8356,
+    "capacityMw": 2520,
+    "fuelType": "Coal",
+    "country": "China"
+  },
+  {
+    "id": "WRI1070448",
+    "name": "Zheneng Yueqing power station",
+    "lat": 28.1704,
+    "lng": 121.0889,
+    "capacityMw": 2520,
+    "fuelType": "Coal",
+    "country": "China"
+  },
+  {
+    "id": "IND0000410",
+    "name": "Shri Singaji MALWA TPP",
+    "lat": 22.0971,
+    "lng": 76.5317,
+    "capacityMw": 2520,
+    "fuelType": "Coal",
+    "country": "India"
+  },
+  {
+    "id": "WRI1002989",
+    "name": "Moldavskaya GRES",
+    "lat": 46.6292,
+    "lng": 29.9407,
+    "capacityMw": 2520,
+    "fuelType": "Coal",
+    "country": "Moldova"
+  },
+  {
+    "id": "WRI1003737",
+    "name": "Konakovskaya",
+    "lat": 56.741,
+    "lng": 36.7707,
+    "capacityMw": 2520,
+    "fuelType": "Gas",
+    "country": "Russia"
+  },
+  {
+    "id": "WRI1061052",
+    "name": "Black Point Power Station",
+    "lat": 22.41,
+    "lng": 113.91,
+    "capacityMw": 2500,
+    "fuelType": "Gas",
+    "country": "China"
+  },
+  {
+    "id": "WRI1070189",
+    "name": "CKI Lamma power station",
+    "lat": 22.2185,
+    "lng": 114.1082,
+    "capacityMw": 2500,
+    "fuelType": "Coal",
+    "country": "China"
+  },
+  {
+    "id": "WRI1070768",
+    "name": "Huainan Luohe power station",
+    "lat": 32.6837,
+    "lng": 117.0753,
+    "capacityMw": 2500,
+    "fuelType": "Coal",
+    "country": "China"
+  },
+  {
+    "id": "WRI1030695",
+    "name": "QURAYYAH -STEAM",
+    "lat": 25.86,
+    "lng": 50.118,
+    "capacityMw": 2500,
+    "fuelType": "Gas",
+    "country": "Saudi Arabia"
+  },
+  {
+    "id": "USA0008042",
+    "name": "Belews Creek",
+    "lat": 36.2811,
+    "lng": -80.0603,
+    "capacityMw": 2491.2,
+    "fuelType": "Coal",
+    "country": "United States of America"
+  },
+  {
+    "id": "CAN0002219",
+    "name": "Revelstoke",
+    "lat": 51.0486,
+    "lng": -118.1939,
+    "capacityMw": 2480,
+    "fuelType": "Hydro",
+    "country": "Canada"
+  },
+  {
+    "id": "USA0006090",
+    "name": "Sherburne County",
+    "lat": 45.3808,
+    "lng": -93.8931,
+    "capacityMw": 2469.3,
+    "fuelType": "Coal",
+    "country": "United States of America"
+  },
+  {
+    "id": "USA0002866",
+    "name": "FirstEnergy W H Sammis",
+    "lat": 40.5317,
+    "lng": -80.6319,
+    "capacityMw": 2468.1,
+    "fuelType": "Coal",
+    "country": "United States of America"
+  },
+  {
+    "id": "WRI1003870",
+    "name": "Zhigulevskaya HPP",
+    "lat": 53.4265,
+    "lng": 49.4794,
+    "capacityMw": 2467,
+    "fuelType": "Hydro",
+    "country": "Russia"
+  },
+  {
+    "id": "WRI1019288",
+    "name": "Eems",
+    "lat": 53.4441,
+    "lng": 6.856,
+    "capacityMw": 2465,
+    "fuelType": "Gas",
+    "country": "Netherlands"
+  },
+  {
+    "id": "BRA0027050",
+    "name": "Paulo Afonso IV",
+    "lat": -9.4132,
+    "lng": -38.2106,
+    "capacityMw": 2462.4,
+    "fuelType": "Hydro",
+    "country": "Brazil"
+  },
+  {
+    "id": "GEODB0043036",
+    "name": "Lukoml Thermal Power Plant Belarus",
+    "lat": 54.6803,
+    "lng": 29.1341,
+    "capacityMw": 2460,
+    "fuelType": "Gas",
+    "country": "Belarus"
+  },
+  {
+    "id": "WRI1070200",
+    "name": "Xishan Gujiao power station",
+    "lat": 37.8915,
+    "lng": 112.0886,
+    "capacityMw": 2460,
+    "fuelType": "Coal",
+    "country": "China"
+  },
+  {
+    "id": "WRI1070614",
+    "name": "Yangzhou-2 power station",
+    "lat": 32.2684,
+    "lng": 119.4193,
+    "capacityMw": 2460,
+    "fuelType": "Coal",
+    "country": "China"
+  },
+  {
+    "id": "USA0003921",
+    "name": "Chief Joseph",
+    "lat": 47.9951,
+    "lng": -119.6404,
+    "capacityMw": 2456.1999999999994,
+    "fuelType": "Hydro",
+    "country": "United States of America"
+  },
+  {
+    "id": "WRI1000288",
+    "name": "Aksu power station",
+    "lat": 52.12,
+    "lng": 76.875,
+    "capacityMw": 2450,
+    "fuelType": "Coal",
+    "country": "Kazakhstan"
+  },
+  {
+    "id": "USA0006022",
+    "name": "Braidwood Generation Station",
+    "lat": 41.2435,
+    "lng": -88.2286,
+    "capacityMw": 2449.8,
+    "fuelType": "Nuclear",
+    "country": "United States of America"
+  },
+  {
+    "id": "USA0006023",
+    "name": "Byron Generating Station",
+    "lat": 42.0742,
+    "lng": -89.2819,
+    "capacityMw": 2449.8,
+    "fuelType": "Nuclear",
+    "country": "United States of America"
+  },
+  {
+    "id": "USA0006043",
+    "name": "Martin",
+    "lat": 27.0536,
+    "lng": -80.5628,
+    "capacityMw": 2448.4999999999995,
+    "fuelType": "Gas",
+    "country": "United States of America"
+  },
+  {
+    "id": "WRI1003711",
+    "name": "Iriklinskaya",
+    "lat": 51.754,
+    "lng": 58.8033,
+    "capacityMw": 2444,
+    "fuelType": "Gas",
+    "country": "Russia"
+  },
+  {
+    "id": "USA0008066",
+    "name": "Jim Bridger",
+    "lat": 41.7378,
+    "lng": -108.7875,
+    "capacityMw": 2441.8999999999996,
+    "fuelType": "Coal",
+    "country": "United States of America"
+  },
+  {
+    "id": "USA0006152",
+    "name": "Sequoyah",
+    "lat": 35.2267,
+    "lng": -85.0917,
+    "capacityMw": 2441,
+    "fuelType": "Nuclear",
+    "country": "United States of America"
+  },
+  {
+    "id": "USA0006038",
+    "name": "McGuire",
+    "lat": 35.4331,
+    "lng": -80.9486,
+    "capacityMw": 2440.6,
+    "fuelType": "Nuclear",
+    "country": "United States of America"
+  },
+  {
+    "id": "USA0001403",
+    "name": "Nine Mile Point",
+    "lat": 29.9472,
+    "lng": -90.1458,
+    "capacityMw": 2439.7,
+    "fuelType": "Gas",
+    "country": "United States of America"
+  },
+  {
+    "id": "WRI1070041",
+    "name": "Daihai power station",
+    "lat": 40.5204,
+    "lng": 112.6674,
+    "capacityMw": 2430,
+    "fuelType": "Coal",
+    "country": "China"
+  },
+  {
+    "id": "WRI1008747",
+    "name": "APC UAN",
+    "lat": 24.4375,
+    "lng": 54.491,
+    "capacityMw": 2430,
+    "fuelType": "Gas",
+    "country": "United Arab Emirates"
+  },
+  {
+    "id": "USA0006145",
+    "name": "Comanche Peak",
+    "lat": 32.2984,
+    "lng": -97.7855,
+    "capacityMw": 2430,
+    "fuelType": "Nuclear",
+    "country": "United States of America"
+  },
+  {
+    "id": "USA0000649",
+    "name": "Vogtle",
+    "lat": 33.1427,
+    "lng": -81.7625,
+    "capacityMw": 2430,
+    "fuelType": "Nuclear",
+    "country": "United States of America"
+  },
+  {
+    "id": "USA0002693",
+    "name": "Robert Moses Niagara",
+    "lat": 43.1427,
+    "lng": -79.0394,
+    "capacityMw": 2429.1000000000004,
+    "fuelType": "Hydro",
+    "country": "United States of America"
+  },
+  {
+    "id": "USA0055380",
+    "name": "Union Power Station",
+    "lat": 33.2961,
+    "lng": -92.5894,
+    "capacityMw": 2428,
+    "fuelType": "Gas",
+    "country": "United States of America"
+  },
+  {
+    "id": "WRI1005103",
+    "name": "Zmiivska power station",
+    "lat": 49.5853,
+    "lng": 36.5236,
+    "capacityMw": 2425,
+    "fuelType": "Coal",
+    "country": "Ukraine"
+  },
+  {
+    "id": "WRI1000245",
+    "name": "Kapar Energy Ventures (KEV)",
+    "lat": 3.1167,
+    "lng": 101.3217,
+    "capacityMw": 2420,
+    "fuelType": "Gas",
+    "country": "Malaysia"
+  },
+  {
+    "id": "CAN0002175",
+    "name": "La Grande-3",
+    "lat": 53.7274,
+    "lng": -75.9874,
+    "capacityMw": 2417,
+    "fuelType": "Hydro",
+    "country": "Canada"
+  },
+  {
+    "id": "WRI1003819",
+    "name": "Stavropolskaya GRES",
+    "lat": 45.3122,
+    "lng": 41.5111,
+    "capacityMw": 2415,
+    "fuelType": "Gas",
+    "country": "Russia"
+  },
+  {
+    "id": "USA0006036",
+    "name": "Catawba",
+    "lat": 35.0514,
+    "lng": -81.0694,
+    "capacityMw": 2410.2,
+    "fuelType": "Nuclear",
+    "country": "United States of America"
+  },
+  {
+    "id": "WRI1000366",
+    "name": "Hsinta (gas)",
+    "lat": 22.8519,
+    "lng": 120.1991,
+    "capacityMw": 2410,
+    "fuelType": "Gas",
+    "country": "Taiwan"
+  },
+  {
+    "id": "WRI1002179",
+    "name": "Azerbaijan TPP",
+    "lat": 40.78,
+    "lng": 46.9901,
+    "capacityMw": 2400,
+    "fuelType": "Oil",
+    "country": "Azerbaijan"
+  },
+  {
+    "id": "WRI1070646",
+    "name": "Datang Wushashan power station",
+    "lat": 29.505,
+    "lng": 121.6627,
+    "capacityMw": 2400,
+    "fuelType": "Coal",
+    "country": "China"
+  },
+  {
+    "id": "WRI1070191",
+    "name": "Diandong power station",
+    "lat": 25.1995,
+    "lng": 104.6826,
+    "capacityMw": 2400,
+    "fuelType": "Coal",
+    "country": "China"
+  },
+  {
+    "id": "WRI1070068",
+    "name": "Fuzhou Kemen power station",
+    "lat": 26.3736,
+    "lng": 119.7621,
+    "capacityMw": 2400,
+    "fuelType": "Coal",
+    "country": "China"
+  },
+  {
+    "id": "WRI1070884",
+    "name": "Guadian Dam",
+    "lat": 27.8221,
+    "lng": 101.9025,
+    "capacityMw": 2400,
+    "fuelType": "Hydro",
+    "country": "China"
+  },
+  {
+    "id": "WRI1000470",
+    "name": "Guandi",
+    "lat": 27.82,
+    "lng": 101.88,
+    "capacityMw": 2400,
+    "fuelType": "Hydro",
+    "country": "China"
+  },
+  {
+    "id": "WRI1070064",
+    "name": "Guangan power station",
+    "lat": 30.5288,
+    "lng": 106.8256,
+    "capacityMw": 2400,
+    "fuelType": "Coal",
+    "country": "China"
+  },
+  {
+    "id": "WRI1000468",
+    "name": "Guangzhou Pump Storage",
+    "lat": 23.7657,
+    "lng": 113.9536,
+    "capacityMw": 2400,
+    "fuelType": "Hydro",
+    "country": "China"
+  },
+  {
+    "id": "WRI1070100",
+    "name": "Guizhou Faer power station",
+    "lat": 26.3251,
+    "lng": 104.7706,
+    "capacityMw": 2400,
+    "fuelType": "Coal",
+    "country": "China"
+  },
+  {
+    "id": "WRI1070177",
+    "name": "Hancheng power station",
+    "lat": 35.6002,
+    "lng": 110.5557,
+    "capacityMw": 2400,
+    "fuelType": "Coal",
+    "country": "China"
+  },
+  {
+    "id": "WRI1070408",
+    "name": "Huaneng Yangluo power station",
+    "lat": 30.6931,
+    "lng": 114.5437,
+    "capacityMw": 2400,
+    "fuelType": "Coal",
+    "country": "China"
+  },
+  {
+    "id": "WRI1000535",
+    "name": "Huizhou",
+    "lat": 23.27,
+    "lng": 114.31,
+    "capacityMw": 2400,
+    "fuelType": "Hydro",
+    "country": "China"
+  },
+  {
+    "id": "WRI1070513",
+    "name": "Lanxi power station",
+    "lat": 29.1861,
+    "lng": 119.5068,
+    "capacityMw": 2400,
+    "fuelType": "Coal",
+    "country": "China"
+  },
+  {
+    "id": "WRI1000469",
+    "name": "Liyuan",
+    "lat": 27.68,
+    "lng": 100.29,
+    "capacityMw": 2400,
+    "fuelType": "Hydro",
+    "country": "China"
+  },
+  {
+    "id": "WRI1070212",
+    "name": "Panxian-2 power station",
+    "lat": 25.4692,
+    "lng": 104.5924,
+    "capacityMw": 2400,
+    "fuelType": "Coal",
+    "country": "China"
+  },
+  {
+    "id": "WRI1070422",
+    "name": "Shenhua Guohua Jinjie power station",
+    "lat": 38.7365,
+    "lng": 110.1661,
+    "capacityMw": 2400,
+    "fuelType": "Coal",
+    "country": "China"
+  },
+  {
+    "id": "WRI1070816",
+    "name": "Shenhua Hequ power station",
+    "lat": 39.3829,
+    "lng": 111.1852,
+    "capacityMw": 2400,
+    "fuelType": "Coal",
+    "country": "China"
+  },
+  {
+    "id": "WRI1070411",
+    "name": "Xiangfan power station",
+    "lat": 31.9122,
+    "lng": 112.1662,
+    "capacityMw": 2400,
+    "fuelType": "Coal",
+    "country": "China"
+  },
+  {
+    "id": "WRI1070843",
+    "name": "Xibaipo power station",
+    "lat": 38.2451,
+    "lng": 114.2149,
+    "capacityMw": 2400,
+    "fuelType": "Coal",
+    "country": "China"
+  },
+  {
+    "id": "IND0000208",
+    "name": "KORADI",
+    "lat": 21.2414,
+    "lng": 79.096,
+    "capacityMw": 2400,
+    "fuelType": "Coal",
+    "country": "India"
+  },
+  {
+    "id": "IND0000519",
+    "name": "KUDGI",
+    "lat": 16.4994,
+    "lng": 75.8349,
+    "capacityMw": 2400,
+    "fuelType": "Coal",
+    "country": "India"
+  },
+  {
+    "id": "IND0000441",
+    "name": "TAMNAR TPP",
+    "lat": 22.0987,
+    "lng": 83.4513,
+    "capacityMw": 2400,
+    "fuelType": "Coal",
+    "country": "India"
+  },
+  {
+    "id": "MEX0001853",
+    "name": "Manuel Moreno Torres (Chicoasén)",
+    "lat": 16.9428,
+    "lng": -93.1012,
+    "capacityMw": 2400,
+    "fuelType": "Hydro",
+    "country": "Mexico"
+  },
+  {
+    "id": "WRI1003669",
+    "name": "Berezovskaya GRES",
+    "lat": 55.5794,
+    "lng": 89.0725,
+    "capacityMw": 2400,
+    "fuelType": "Coal",
+    "country": "Russia"
+  },
+  {
+    "id": "WRI1000160",
+    "name": "Mae Mah",
+    "lat": 18.2963,
+    "lng": 99.7499,
+    "capacityMw": 2400,
+    "fuelType": "Coal",
+    "country": "Thailand"
+  },
+  {
+    "id": "WRI1018917",
+    "name": "Atatürk Dam",
+    "lat": 37.4825,
+    "lng": 38.3186,
+    "capacityMw": 2400,
+    "fuelType": "Hydro",
+    "country": "Turkey"
+  },
+  {
+    "id": "WRI1030899",
+    "name": "Son La",
+    "lat": 21.4971,
+    "lng": 103.996,
+    "capacityMw": 2400,
+    "fuelType": "Hydro",
+    "country": "Vietnam"
+  },
+  {
+    "id": "USA0000130",
+    "name": "Cross",
+    "lat": 33.3715,
+    "lng": -80.1132,
+    "capacityMw": 2390.1,
+    "fuelType": "Coal",
+    "country": "United States of America"
+  },
+  {
+    "id": "USA0002103",
+    "name": "Labadie",
+    "lat": 38.5622,
+    "lng": -90.8377,
+    "capacityMw": 2389.4,
+    "fuelType": "Coal",
+    "country": "United States of America"
+  },
+  {
+    "id": "USA0002410",
+    "name": "PSEG Salem Generating Station",
+    "lat": 39.4625,
+    "lng": -75.5358,
+    "capacityMw": 2381.8,
+    "fuelType": "Nuclear",
+    "country": "United States of America"
+  },
+  {
+    "id": "WRI1070424",
+    "name": "Huolinhe Zhanute power station",
+    "lat": 45.4098,
+    "lng": 119.5971,
+    "capacityMw": 2380,
+    "fuelType": "Coal",
+    "country": "China"
+  },
+  {
+    "id": "USA0006146",
+    "name": "Martin Lake",
+    "lat": 32.2606,
+    "lng": -94.5706,
+    "capacityMw": 2379.6000000000004,
+    "fuelType": "Coal",
+    "country": "United States of America"
+  },
+  {
+    "id": "USA0000620",
+    "name": "Sanford",
+    "lat": 28.8419,
+    "lng": -81.3256,
+    "capacityMw": 2377.7999999999997,
+    "fuelType": "Gas",
+    "country": "United States of America"
+  },
+  {
+    "id": "USA0001588",
+    "name": "Mystic Generating Station",
+    "lat": 42.3908,
+    "lng": -71.0675,
+    "capacityMw": 2375.6,
+    "fuelType": "Gas",
+    "country": "United States of America"
+  },
+  {
+    "id": "USA0006076",
+    "name": "Colstrip",
+    "lat": 45.8831,
+    "lng": -106.614,
+    "capacityMw": 2363.4,
+    "fuelType": "Coal",
+    "country": "United States of America"
+  },
+  {
+    "id": "WRI1000117",
+    "name": "Arnot power station",
+    "lat": -25.9444,
+    "lng": 29.7917,
+    "capacityMw": 2352,
+    "fuelType": "Coal",
+    "country": "South Africa"
+  },
+  {
+    "id": "IND0000169",
+    "name": "KAHALGAON",
+    "lat": 25.2349,
+    "lng": 87.2635,
+    "capacityMw": 2340,
+    "fuelType": "Coal",
+    "country": "India"
+  },
+  {
+    "id": "USA0006026",
+    "name": "LaSalle Generating Station",
+    "lat": 41.2455,
+    "lng": -88.6691,
+    "capacityMw": 2340,
+    "fuelType": "Nuclear",
+    "country": "United States of America"
+  },
+  {
+    "id": "WRI1005097",
+    "name": "Burshtyn power station",
+    "lat": 49.2104,
+    "lng": 24.6665,
+    "capacityMw": 2334,
+    "fuelType": "Coal",
+    "country": "Ukraine"
+  },
+  {
+    "id": "USA0006099",
+    "name": "Diablo Canyon",
+    "lat": 35.2115,
+    "lng": -120.8555,
+    "capacityMw": 2323,
+    "fuelType": "Nuclear",
+    "country": "United States of America"
+  },
+  {
+    "id": "IND0000081",
+    "name": "CHHABRA TPS",
+    "lat": 24.6217,
+    "lng": 77.0357,
+    "capacityMw": 2320,
+    "fuelType": "Coal",
+    "country": "India"
+  },
+  {
+    "id": "IND0000273",
+    "name": "MOUDA STPS",
+    "lat": 21.1797,
+    "lng": 79.3978,
+    "capacityMw": 2320,
+    "fuelType": "Coal",
+    "country": "India"
+  },
+  {
+    "id": "USA0001378",
+    "name": "Paradise",
+    "lat": 37.2608,
+    "lng": -86.9783,
+    "capacityMw": 2310.2,
+    "fuelType": "Gas",
+    "country": "United States of America"
+  },
+  {
+    "id": "WRI1000664",
+    "name": "Shin Oita",
+    "lat": 33.2672,
+    "lng": 131.7076,
+    "capacityMw": 2295,
+    "fuelType": "Gas",
+    "country": "Japan"
+  },
+  {
+    "id": "USA0007873",
+    "name": "H L Culbreath Bayside Power Station",
+    "lat": 27.9072,
+    "lng": -82.4231,
+    "capacityMw": 2294.0000000000005,
+    "fuelType": "Gas",
+    "country": "United States of America"
+  },
+  {
+    "id": "WRI1002757",
+    "name": "PORCHEVILLE",
+    "lat": 48.9692,
+    "lng": 1.7588,
+    "capacityMw": 2290,
+    "fuelType": "Oil",
+    "country": "France"
+  },
+  {
+    "id": "USA0006000",
+    "name": "Donald C Cook",
+    "lat": 41.9756,
+    "lng": -86.5652,
+    "capacityMw": 2285.3,
+    "fuelType": "Nuclear",
+    "country": "United States of America"
+  },
+  {
+    "id": "USA0006105",
+    "name": "Limerick",
+    "lat": 40.2243,
+    "lng": -75.5874,
+    "capacityMw": 2277,
+    "fuelType": "Nuclear",
+    "country": "United States of America"
+  },
+  {
+    "id": "WRI1000628",
+    "name": "Yokosuka",
+    "lat": 35.2148,
+    "lng": 139.7173,
+    "capacityMw": 2274,
+    "fuelType": "Oil",
+    "country": "Japan"
+  },
+  {
+    "id": "WRI1070828",
+    "name": "Panshan power station",
+    "lat": 39.9793,
+    "lng": 117.4628,
+    "capacityMw": 2260,
+    "fuelType": "Coal",
+    "country": "China"
+  },
+  {
+    "id": "WRI1000074",
+    "name": "North Giza",
+    "lat": 30.2483,
+    "lng": 30.9471,
+    "capacityMw": 2250,
+    "fuelType": "Gas",
+    "country": "Egypt"
+  },
+  {
+    "id": "WRI1000091",
+    "name": "Nubaria",
+    "lat": 30.6993,
+    "lng": 30.6671,
+    "capacityMw": 2250,
+    "fuelType": "Gas",
+    "country": "Egypt"
+  },
+  {
+    "id": "WRI1008362",
+    "name": "Rutenberg",
+    "lat": 31.6299,
+    "lng": 34.5216,
+    "capacityMw": 2250,
+    "fuelType": "Coal",
+    "country": "Israel"
+  },
+  {
+    "id": "GEODB0004961",
+    "name": "PowerSeraya Pulau Seraya Oil Power Station Singapore",
+    "lat": 1.28,
+    "lng": 103.727,
+    "capacityMw": 2250,
+    "fuelType": "Oil",
+    "country": "Singapore"
+  },
+  {
+    "id": "USA0007805",
+    "name": "Sherwood H Smith Jr Energy Complex",
+    "lat": 34.8392,
+    "lng": -79.7406,
+    "capacityMw": 2244.8,
+    "fuelType": "Gas",
+    "country": "United States of America"
+  },
+  {
+    "id": "WRI1000099",
+    "name": "Abu Kir",
+    "lat": 31.2694,
+    "lng": 30.1409,
+    "capacityMw": 2236,
+    "fuelType": "Gas",
+    "country": "Egypt"
+  },
+  {
+    "id": "WRI1003839",
+    "name": "Troitskaya GRES",
+    "lat": 54.0369,
+    "lng": 61.6472,
+    "capacityMw": 2234,
+    "fuelType": "Coal",
+    "country": "Russia"
+  },
+  {
+    "id": "USA0007302",
+    "name": "Hines Energy Complex",
+    "lat": 27.7882,
+    "lng": -81.87,
+    "capacityMw": 2234,
+    "fuelType": "Gas",
+    "country": "United States of America"
+  },
+  {
+    "id": "WRI1000140",
+    "name": "Tashkent",
+    "lat": 41.3822,
+    "lng": 69.3677,
+    "capacityMw": 2230,
+    "fuelType": "Gas",
+    "country": "Uzbekistan"
+  },
+  {
+    "id": "USA0006073",
+    "name": "Victor J Daniel Jr",
+    "lat": 30.5322,
+    "lng": -88.5553,
+    "capacityMw": 2229,
+    "fuelType": "Gas",
+    "country": "United States of America"
+  },
+  {
+    "id": "USA0001356",
+    "name": "Ghent",
+    "lat": 38.7497,
+    "lng": -85.035,
+    "capacityMw": 2225.8999999999996,
+    "fuelType": "Coal",
+    "country": "United States of America"
+  },
+  {
+    "id": "WRI1003770",
+    "name": "Novocherkasskaya GRES",
+    "lat": 47.4,
+    "lng": 40.2333,
+    "capacityMw": 2214,
+    "fuelType": "Coal",
+    "country": "Russia"
+  },
+  {
+    "id": "WRI1023718",
+    "name": "Alba Power Station",
+    "lat": 26.0945,
+    "lng": 50.6008,
+    "capacityMw": 2204,
+    "fuelType": "Gas",
+    "country": "Bahrain"
+  },
+  {
+    "id": "USA0006085",
+    "name": "R M Schahfer",
+    "lat": 41.2164,
+    "lng": -87.0261,
+    "capacityMw": 2201.4,
+    "fuelType": "Coal",
+    "country": "United States of America"
+  },
+  {
+    "id": "AUS0000280",
+    "name": "Liddell",
+    "lat": -32.3713,
+    "lng": 150.9776,
+    "capacityMw": 2200,
+    "fuelType": "Coal",
+    "country": "Australia"
+  },
+  {
+    "id": "WRI1061821",
+    "name": "Zainskaya GRES",
+    "lat": 55.2903,
+    "lng": 52.0228,
+    "capacityMw": 2200,
+    "fuelType": "Gas",
+    "country": "Russia"
+  },
+  {
+    "id": "WRI1000367",
+    "name": "Hsinta (coal)",
+    "lat": 22.8558,
+    "lng": 120.1972,
+    "capacityMw": 2200,
+    "fuelType": "Coal",
+    "country": "Taiwan"
+  },
+  {
+    "id": "WRI1008746",
+    "name": "TAPCO",
+    "lat": 24.768,
+    "lng": 54.6873,
+    "capacityMw": 2200,
+    "fuelType": "Gas",
+    "country": "United Arab Emirates"
+  },
+  {
+    "id": "WRI1018645",
+    "name": "Fransisco de Miranda (Caruachi)",
+    "lat": 8.16,
+    "lng": -62.8,
+    "capacityMw": 2196,
+    "fuelType": "Hydro",
+    "country": "Venezuela"
+  },
+  {
+    "id": "AUS0000092",
+    "name": "Loy Yang A",
+    "lat": -38.2536,
+    "lng": 146.5746,
+    "capacityMw": 2180,
+    "fuelType": "Coal",
+    "country": "Australia"
+  },
+  {
+    "id": "GBR1000372",
+    "name": "Pembroke",
+    "lat": 51.685,
+    "lng": -4.99,
+    "capacityMw": 2180,
+    "fuelType": "Gas",
+    "country": "United Kingdom"
+  },
+  {
+    "id": "WRI1000676",
+    "name": "Onagawa",
+    "lat": 38.4,
+    "lng": 141.5,
+    "capacityMw": 2174,
+    "fuelType": "Nuclear",
+    "country": "Japan"
+  },
+  {
+    "id": "USA0000566",
+    "name": "Millstone",
+    "lat": 41.3107,
+    "lng": -72.1677,
+    "capacityMw": 2162.9,
+    "fuelType": "Nuclear",
+    "country": "United States of America"
+  },
+  {
+    "id": "CAN0002074",
+    "name": "Pickering B",
+    "lat": 43.8096,
+    "lng": -79.0639,
+    "capacityMw": 2160,
+    "fuelType": "Nuclear",
+    "country": "Canada"
+  },
+  {
+    "id": "WRI1000471",
+    "name": "Ludila",
+    "lat": 26.2,
+    "lng": 100.82,
+    "capacityMw": 2160,
+    "fuelType": "Hydro",
+    "country": "China"
+  },
+  {
+    "id": "WRI1075763",
+    "name": "Xinjiang Qiya Smelter power station",
+    "lat": 44.8594,
+    "lng": 89.0243,
+    "capacityMw": 2160,
+    "fuelType": "Coal",
+    "country": "China"
+  },
+  {
+    "id": "WRI1070770",
+    "name": "Yaomeng power station",
+    "lat": 33.7375,
+    "lng": 113.2419,
+    "capacityMw": 2160,
+    "fuelType": "Coal",
+    "country": "China"
+  },
+  {
+    "id": "USA0006068",
+    "name": "Jeffrey Energy Center",
+    "lat": 39.2865,
+    "lng": -96.1172,
+    "capacityMw": 2160,
+    "fuelType": "Coal",
+    "country": "United States of America"
+  },
+  {
+    "id": "USA0003082",
+    "name": "John Day",
+    "lat": 45.7164,
+    "lng": -120.6941,
+    "capacityMw": 2160,
+    "fuelType": "Hydro",
+    "country": "United States of America"
+  },
+  {
+    "id": "USA0006045",
+    "name": "St Lucie",
+    "lat": 27.3486,
+    "lng": -80.2464,
+    "capacityMw": 2160,
+    "fuelType": "Nuclear",
+    "country": "United States of America"
+  },
+  {
+    "id": "USA0000994",
+    "name": "AES Petersburg",
+    "lat": 38.5281,
+    "lng": -87.2525,
+    "capacityMw": 2154.8,
+    "fuelType": "Coal",
+    "country": "United States of America"
+  },
+  {
+    "id": "CAN0002088",
+    "name": "Sundance",
+    "lat": 53.5075,
+    "lng": -114.5569,
+    "capacityMw": 2141,
+    "fuelType": "Coal",
+    "country": "Canada"
+  },
+  {
+    "id": "WRI1019174",
+    "name": "Temelín",
+    "lat": 49.1796,
+    "lng": 14.3795,
+    "capacityMw": 2133,
+    "fuelType": "Nuclear",
+    "country": "Czech Republic"
+  },
+  {
+    "id": "WRI1070575",
+    "name": "XPCC Shihezi Cogen power station",
+    "lat": 44.4281,
+    "lng": 86.0936,
+    "capacityMw": 2120,
+    "fuelType": "Coal",
+    "country": "China"
+  },
+  {
+    "id": "USA0002727",
+    "name": "Marshall (NC)",
+    "lat": 35.5975,
+    "lng": -80.9658,
+    "capacityMw": 2119,
+    "fuelType": "Coal",
+    "country": "United States of America"
+  },
+  {
+    "id": "WRI1008731",
+    "name": "FAPCO (Fuj F2)",
+    "lat": 25.3142,
+    "lng": 56.3728,
+    "capacityMw": 2114,
+    "fuelType": "Gas",
+    "country": "United Arab Emirates"
+  },
+  {
+    "id": "CAN0002174",
+    "name": "La Grande-2-A",
+    "lat": 53.7808,
+    "lng": -77.5483,
+    "capacityMw": 2106,
+    "fuelType": "Hydro",
+    "country": "Canada"
+  },
+  {
+    "id": "WRI1075723",
+    "name": "Shenhua Jiujiang power station",
+    "lat": 29.8266,
+    "lng": 116.376,
+    "capacityMw": 2104,
+    "fuelType": "Coal",
+    "country": "China"
+  },
+  {
+    "id": "WRI1070846",
+    "name": "Beijing - Northwest",
+    "lat": 39.9417,
+    "lng": 116.1257,
+    "capacityMw": 2100,
+    "fuelType": "Gas",
+    "country": "China"
+  },
+  {
+    "id": "WRI1000472",
+    "name": "Gongzui",
+    "lat": 29.31,
+    "lng": 103.48,
+    "capacityMw": 2100,
+    "fuelType": "Hydro",
+    "country": "China"
+  },
+  {
+    "id": "WRI1000106",
+    "name": "High Dam",
+    "lat": 23.9721,
+    "lng": 32.8828,
+    "capacityMw": 2100,
+    "fuelType": "Hydro",
+    "country": "Egypt"
+  },
+  {
+    "id": "WRI1005614",
+    "name": "BoA 2",
+    "lat": 51.0365,
+    "lng": 6.6133,
+    "capacityMw": 2100,
+    "fuelType": "Coal",
+    "country": "Germany"
+  },
+  {
+    "id": "IND0000117",
+    "name": "FARAKKA STPS",
+    "lat": 24.772,
+    "lng": 87.894,
+    "capacityMw": 2100,
+    "fuelType": "Coal",
+    "country": "India"
+  },
+  {
+    "id": "WRI1008714",
+    "name": "Al-Shemal",
+    "lat": 36.0547,
+    "lng": 43.2961,
+    "capacityMw": 2100,
+    "fuelType": "Oil",
+    "country": "Iraq"
+  },
+  {
+    "id": "WRI1000669",
+    "name": "J-POWER Tachibana-wan power station",
+    "lat": 33.8572,
+    "lng": 134.6514,
+    "capacityMw": 2100,
+    "fuelType": "Coal",
+    "country": "Japan"
+  },
+  {
+    "id": "WRI1000648",
+    "name": "Kainan",
+    "lat": 34.152,
+    "lng": 135.1876,
+    "capacityMw": 2100,
+    "fuelType": "Oil",
+    "country": "Japan"
+  },
+  {
+    "id": "WRI1000285",
+    "name": "Tg. Bin Energy",
+    "lat": 1.3348,
+    "lng": 103.5422,
+    "capacityMw": 2100,
+    "fuelType": "Coal",
+    "country": "Malaysia"
+  },
+  {
+    "id": "MEX0001766",
+    "name": "Adolfo López Mateos (Tuxpan)",
+    "lat": 21.0151,
+    "lng": -97.3334,
+    "capacityMw": 2100,
+    "fuelType": "Oil",
+    "country": "Mexico"
+  },
+  {
+    "id": "WRI1000139",
+    "name": "Novo-Angren power station",
+    "lat": 40.9233,
+    "lng": 69.8174,
+    "capacityMw": 2100,
+    "fuelType": "Coal",
+    "country": "Uzbekistan"
+  },
+  {
+    "id": "WRI1000100",
+    "name": "Sidi Krir",
+    "lat": 31.043,
+    "lng": 29.6652,
+    "capacityMw": 2092,
+    "fuelType": "Gas",
+    "country": "Egypt"
+  },
+  {
+    "id": "WRI1070375",
+    "name": "Hezhou power station",
+    "lat": 24.7361,
+    "lng": 111.3464,
+    "capacityMw": 2090,
+    "fuelType": "Coal",
+    "country": "China"
+  },
+  {
+    "id": "WRI1018702",
+    "name": "Zonguldak Eren (ZETES)",
+    "lat": 41.5035,
+    "lng": 31.8875,
+    "capacityMw": 2090,
+    "fuelType": "Coal",
+    "country": "Turkey"
+  },
+  {
+    "id": "BRA0001194",
+    "name": "Itumbiara",
+    "lat": -18.4213,
+    "lng": -49.116,
+    "capacityMw": 2080.5,
+    "fuelType": "Hydro",
+    "country": "Brazil"
+  },
+  {
+    "id": "WRI1070341",
+    "name": "Huadian Laizhou power station",
+    "lat": 37.4323,
+    "lng": 120.0177,
+    "capacityMw": 2078,
+    "fuelType": "Coal",
+    "country": "China"
+  },
+  {
+    "id": "WRI1000110",
+    "name": "Cahora Bassa",
+    "lat": -15.5859,
+    "lng": 32.7047,
+    "capacityMw": 2075,
+    "fuelType": "Hydro",
+    "country": "Mozambique"
+  },
+  {
+    "id": "WRI1030689",
+    "name": "Riyadh 8",
+    "lat": 24.6,
+    "lng": 46.571,
+    "capacityMw": 2071.92,
+    "fuelType": "Gas",
+    "country": "Saudi Arabia"
+  },
+  {
+    "id": "WRI1005977",
+    "name": "Neurath power station",
+    "lat": 51.0395,
+    "lng": 6.615,
+    "capacityMw": 2068,
+    "fuelType": "Coal",
+    "country": "Germany"
+  },
+  {
+    "id": "WRI1070566",
+    "name": "Huadian Shiliquan power station",
+    "lat": 34.8144,
+    "lng": 117.5731,
+    "capacityMw": 2060,
+    "fuelType": "Coal",
+    "country": "China"
+  },
+  {
+    "id": "WRI1070758",
+    "name": "Huaneng Jinling power station",
+    "lat": 32.1716,
+    "lng": 119.0195,
+    "capacityMw": 2060,
+    "fuelType": "Coal",
+    "country": "China"
+  },
+  {
+    "id": "WRI1070654",
+    "name": "Pingdingshan Luyang power station",
+    "lat": 33.8211,
+    "lng": 113.0146,
+    "capacityMw": 2060,
+    "fuelType": "Coal",
+    "country": "China"
+  },
+  {
+    "id": "WRI1070312",
+    "name": "Rizhao power station",
+    "lat": 35.345,
+    "lng": 119.5111,
+    "capacityMw": 2060,
+    "fuelType": "Coal",
+    "country": "China"
+  },
+  {
+    "id": "WRI1070498",
+    "name": "Shuangliao West power station",
+    "lat": 43.5282,
+    "lng": 123.463,
+    "capacityMw": 2060,
+    "fuelType": "Coal",
+    "country": "China"
+  },
+  {
+    "id": "WRI1008738",
+    "name": "Jebel Ali M",
+    "lat": 25.0592,
+    "lng": 55.1181,
+    "capacityMw": 2060,
+    "fuelType": "Gas",
+    "country": "United Arab Emirates"
+  },
+  {
+    "id": "WRI1030684",
+    "name": "Riyadh 12",
+    "lat": 24.79,
+    "lng": 45.621,
+    "capacityMw": 2055.6000000000004,
+    "fuelType": "Gas",
+    "country": "Saudi Arabia"
+  },
+  {
+    "id": "WRI1002277",
+    "name": "TIHANGE 3",
+    "lat": 50.5342,
+    "lng": 5.2751,
+    "capacityMw": 2053.8,
+    "fuelType": "Nuclear",
+    "country": "Belgium"
+  },
+  {
+    "id": "USA0003944",
+    "name": "FirstEnergy Harrison Power Station",
+    "lat": 39.3842,
+    "lng": -80.3325,
+    "capacityMw": 2052,
+    "fuelType": "Coal",
+    "country": "United States of America"
+  },
+  {
+    "id": "WRI1075821",
+    "name": "Samcheok Green power station",
+    "lat": 37.186,
+    "lng": 129.3418,
+    "capacityMw": 2044,
+    "fuelType": "Coal",
+    "country": "South Korea"
+  },
+  {
+    "id": "WRI1070637",
+    "name": "Shuangyashan power station",
+    "lat": 46.5629,
+    "lng": 131.6684,
+    "capacityMw": 2040,
+    "fuelType": "Coal",
+    "country": "China"
+  },
+  {
+    "id": "WRI1019175",
+    "name": "Dukonavy",
+    "lat": 49.0852,
+    "lng": 16.1479,
+    "capacityMw": 2040,
+    "fuelType": "Nuclear",
+    "country": "Czech Republic"
+  },
+  {
+    "id": "WRI1008186",
+    "name": "Shahid Rajaee",
+    "lat": 36.1595,
+    "lng": 50.2997,
+    "capacityMw": 2040,
+    "fuelType": "Gas",
+    "country": "Iran"
+  },
+  {
+    "id": "WRI1000379",
+    "name": "Kuosheng",
+    "lat": 25.2025,
+    "lng": 121.6629,
+    "capacityMw": 2040,
+    "fuelType": "Nuclear",
+    "country": "Taiwan"
+  },
+  {
+    "id": "USA0000026",
+    "name": "E C Gaston",
+    "lat": 33.2442,
+    "lng": -86.4581,
+    "capacityMw": 2034,
+    "fuelType": "Gas",
+    "country": "United States of America"
+  },
+  {
+    "id": "WRI1000169",
+    "name": "Wang Noi",
+    "lat": 14.2324,
+    "lng": 100.7805,
+    "capacityMw": 2027,
+    "fuelType": "Gas",
+    "country": "Thailand"
+  },
+  {
+    "id": "WRI1061020",
+    "name": "Fangjiashan",
+    "lat": 30.44,
+    "lng": 120.94,
+    "capacityMw": 2024,
+    "fuelType": "Nuclear",
+    "country": "China"
+  },
+  {
+    "id": "WRI1000686",
+    "name": "Ikata",
+    "lat": 33.4909,
+    "lng": 132.3088,
+    "capacityMw": 2022,
+    "fuelType": "Nuclear",
+    "country": "Japan"
+  },
+  {
+    "id": "WRI1070807",
+    "name": "Guodian Shizuishan-2 power station",
+    "lat": 39.2848,
+    "lng": 106.788,
+    "capacityMw": 2020,
+    "fuelType": "Coal",
+    "country": "China"
+  },
+  {
+    "id": "WRI1070407",
+    "name": "Huadian Xisaishan power station",
+    "lat": 30.2031,
+    "lng": 115.1803,
+    "capacityMw": 2020,
+    "fuelType": "Coal",
+    "country": "China"
+  },
+  {
+    "id": "WRI1070672",
+    "name": "Xuchang Yulong power station",
+    "lat": 34.1748,
+    "lng": 113.3581,
+    "capacityMw": 2020,
+    "fuelType": "Coal",
+    "country": "China"
+  },
+  {
+    "id": "WRI1023682",
+    "name": "Centrale Thermique de Jorf Lasfar (JLEC)",
+    "lat": 33.1041,
+    "lng": -8.6378,
+    "capacityMw": 2020,
+    "fuelType": "Coal",
+    "country": "Morocco"
+  },
+  {
+    "id": "USA0000869",
+    "name": "Dresden Generating Station",
+    "lat": 41.39,
+    "lng": -88.27,
+    "capacityMw": 2018.6,
+    "fuelType": "Nuclear",
+    "country": "United States of America"
+  },
+  {
+    "id": "USA0000880",
+    "name": "Quad Cities Generating Station",
+    "lat": 41.7261,
+    "lng": -90.3103,
+    "capacityMw": 2018.6,
+    "fuelType": "Nuclear",
+    "country": "United States of America"
+  },
+  {
+    "id": "WRI1006358",
+    "name": "CN ALMARAZ 1",
+    "lat": 39.807,
+    "lng": -5.6986,
+    "capacityMw": 2016.9,
+    "fuelType": "Nuclear",
+    "country": "Spain"
+  },
+  {
+    "id": "WRI1003761",
+    "name": "Nizhnevartovskaya",
+    "lat": 60.9758,
+    "lng": 76.9433,
+    "capacityMw": 2013,
+    "fuelType": "Gas",
+    "country": "Russia"
+  },
+  {
+    "id": "GBR1000143",
+    "name": "West Burton",
+    "lat": 53.3604,
+    "lng": -0.8102,
+    "capacityMw": 2012,
+    "fuelType": "Coal",
+    "country": "United Kingdom"
+  },
+  {
+    "id": "USA0003122",
+    "name": "Homer City Generating Station",
+    "lat": 40.5128,
+    "lng": -79.1961,
+    "capacityMw": 2012,
+    "fuelType": "Coal",
+    "country": "United States of America"
+  },
+  {
+    "id": "WRI1003675",
+    "name": "Byreyskaya HPP",
+    "lat": 50.27,
+    "lng": 130.3136,
+    "capacityMw": 2010,
+    "fuelType": "Hydro",
+    "country": "Russia"
+  },
+  {
+    "id": "GBR1000142",
+    "name": "Cottam",
+    "lat": 53.304,
+    "lng": -0.7815,
+    "capacityMw": 2008,
+    "fuelType": "Coal",
+    "country": "United Kingdom"
+  },
+  {
+    "id": "GEODB0042859",
+    "name": "Mesaieed CCGT Power Plant Qatar",
+    "lat": 24.9753,
+    "lng": 51.5783,
+    "capacityMw": 2007,
+    "fuelType": "Gas",
+    "country": "Qatar"
+  },
+  {
+    "id": "WRI1005694",
+    "name": "Gersteinwerk",
+    "lat": 51.6725,
+    "lng": 7.7099,
+    "capacityMw": 2004.5,
+    "fuelType": "Gas",
+    "country": "Germany"
+  },
+  {
+    "id": "USA0006014",
+    "name": "Brunswick Nuclear",
+    "lat": 33.9597,
+    "lng": -78.0114,
+    "capacityMw": 2003.2,
+    "fuelType": "Nuclear",
+    "country": "United States of America"
+  },
+  {
+    "id": "WRI1008053",
+    "name": "KOZLODUY",
+    "lat": 43.7438,
+    "lng": 23.7723,
+    "capacityMw": 2000,
+    "fuelType": "Nuclear",
+    "country": "Bulgaria"
+  },
+  {
+    "id": "CAN0002062",
+    "name": "Lennox",
+    "lat": 44.1442,
+    "lng": -76.848,
+    "capacityMw": 2000,
+    "fuelType": "Gas",
+    "country": "Canada"
+  },
+  {
+    "id": "WRI1072550",
+    "name": "Binhai Port Unit 1",
+    "lat": 34.3071,
+    "lng": 120.2469,
+    "capacityMw": 2000,
+    "fuelType": "Coal",
+    "country": "China"
+  },
+  {
+    "id": "WRI1070185",
+    "name": "Bohe Coal",
+    "lat": 22.9657,
+    "lng": 112.1079,
+    "capacityMw": 2000,
+    "fuelType": "Coal",
+    "country": "China"
+  },
+  {
+    "id": "WRI1070316",
+    "name": "Datang Fuzhou power station",
+    "lat": 27.7855,
+    "lng": 116.5638,
+    "capacityMw": 2000,
+    "fuelType": "Coal",
+    "country": "China"
+  },
+  {
+    "id": "WRI1070591",
+    "name": "Datang Shentou power station",
+    "lat": 39.3648,
+    "lng": 112.5333,
+    "capacityMw": 2000,
+    "fuelType": "Coal",
+    "country": "China"
+  },
+  {
+    "id": "WRI1061019",
+    "name": "Fangchenggang",
+    "lat": 21.67,
+    "lng": 108.56,
+    "capacityMw": 2000,
+    "fuelType": "Nuclear",
+    "country": "China"
+  },
+  {
+    "id": "WRI1070326",
+    "name": "Guangdong Huizhou Pinghai power station",
+    "lat": 22.6059,
+    "lng": 114.7419,
+    "capacityMw": 2000,
+    "fuelType": "Coal",
+    "country": "China"
+  },
+  {
+    "id": "WRI1072549",
+    "name": "Guohua Shouguang power station",
+    "lat": 37.2697,
+    "lng": 118.9069,
+    "capacityMw": 2000,
+    "fuelType": "Coal",
+    "country": "China"
+  },
+  {
+    "id": "WRI1070550",
+    "name": "Guohua Xuzhou power station",
+    "lat": 34.3858,
+    "lng": 117.256,
+    "capacityMw": 2000,
+    "fuelType": "Coal",
+    "country": "China"
+  },
+  {
+    "id": "WRI1070162",
+    "name": "Huadian Jurong power station",
+    "lat": 32.1949,
+    "lng": 119.2494,
+    "capacityMw": 2000,
+    "fuelType": "Coal",
+    "country": "China"
+  },
+  {
+    "id": "WRI1070569",
+    "name": "Huadian Weifang power station",
+    "lat": 36.6656,
+    "lng": 119.2632,
+    "capacityMw": 2000,
+    "fuelType": "Coal",
+    "country": "China"
+  },
+  {
+    "id": "WRI1070252",
+    "name": "Huarun Cangnan power station",
+    "lat": 27.4974,
+    "lng": 120.663,
+    "capacityMw": 2000,
+    "fuelType": "Coal",
+    "country": "China"
+  },
+  {
+    "id": "WRI1070594",
+    "name": "Liulin Liansheng power station",
+    "lat": 37.4079,
+    "lng": 110.7761,
+    "capacityMw": 2000,
+    "fuelType": "Coal",
+    "country": "China"
+  },
+  {
+    "id": "WRI1070543",
+    "name": "Lixin Banji power station",
+    "lat": 32.8972,
+    "lng": 116.2425,
+    "capacityMw": 2000,
+    "fuelType": "Coal",
+    "country": "China"
+  },
+  {
+    "id": "WRI1070021",
+    "name": "Shanghai Caojing power station",
+    "lat": 30.7607,
+    "lng": 121.4008,
+    "capacityMw": 2000,
+    "fuelType": "Coal",
+    "country": "China"
+  },
+  {
+    "id": "WRI1070799",
+    "name": "Shanwei Haifeng power station",
+    "lat": 22.7545,
+    "lng": 115.0426,
+    "capacityMw": 2000,
+    "fuelType": "Coal",
+    "country": "China"
+  },
+  {
+    "id": "WRI1070696",
+    "name": "Shenhua Wanzhou power station",
+    "lat": 30.6777,
+    "lng": 108.399,
+    "capacityMw": 2000,
+    "fuelType": "Coal",
+    "country": "China"
+  },
+  {
+    "id": "WRI1070845",
+    "name": "Taishan Expansion Coal Power Plant",
+    "lat": 21.8661,
+    "lng": 112.9213,
+    "capacityMw": 2000,
+    "fuelType": "Coal",
+    "country": "China"
+  },
+  {
+    "id": "WRI1070643",
+    "name": "Zhejiang Taizhou-2 power station",
+    "lat": 29.0132,
+    "lng": 121.6955,
+    "capacityMw": 2000,
+    "fuelType": "Coal",
+    "country": "China"
+  },
+  {
+    "id": "WRI1070516",
+    "name": "Zheneng Liuheng power station",
+    "lat": 29.7592,
+    "lng": 122.1262,
+    "capacityMw": 2000,
+    "fuelType": "Coal",
+    "country": "China"
+  },
+  {
+    "id": "IND0000220",
+    "name": "KUNDANKULAM",
+    "lat": 8.1691,
+    "lng": 77.1327,
+    "capacityMw": 2000,
+    "fuelType": "Nuclear",
+    "country": "India"
+  },
+  {
+    "id": "WRI1026848",
+    "name": "Kudankulam",
+    "lat": 8.1689,
+    "lng": 77.7126,
+    "capacityMw": 2000,
+    "fuelType": "Nuclear",
+    "country": "India"
+  },
+  {
+    "id": "IND0000412",
+    "name": "SIMHADRI",
+    "lat": 17.591,
+    "lng": 83.0917,
+    "capacityMw": 2000,
+    "fuelType": "Coal",
+    "country": "India"
+  },
+  {
+    "id": "IND0000415",
+    "name": "SINGRAULI STPS",
+    "lat": 24.1033,
+    "lng": 82.7068,
+    "capacityMw": 2000,
+    "fuelType": "Coal",
+    "country": "India"
+  },
+  {
+    "id": "WRI1008151",
+    "name": "Karoune 3",
+    "lat": 31.8055,
+    "lng": 50.0893,
+    "capacityMw": 2000,
+    "fuelType": "Hydro",
+    "country": "Iran"
+  },
+  {
+    "id": "WRI1008163",
+    "name": "Masjed Soleyman",
+    "lat": 32.029,
+    "lng": 49.399,
+    "capacityMw": 2000,
+    "fuelType": "Hydro",
+    "country": "Iran"
+  },
+  {
+    "id": "WRI1008183",
+    "name": "Shahid Abbaspuor",
+    "lat": 32.0549,
+    "lng": 49.607,
+    "capacityMw": 2000,
+    "fuelType": "Hydro",
+    "country": "Iran"
+  },
+  {
+    "id": "WRI1000618",
+    "name": "Haramachi power station",
+    "lat": 37.666,
+    "lng": 141.0165,
+    "capacityMw": 2000,
+    "fuelType": "Coal",
+    "country": "Japan"
+  },
+  {
+    "id": "WRI1000629",
+    "name": "Higashi Ogishima",
+    "lat": 35.4954,
+    "lng": 139.745,
+    "capacityMw": 2000,
+    "fuelType": "Gas",
+    "country": "Japan"
+  },
+  {
+    "id": "WRI1000635",
+    "name": "Hitachinaka power station",
+    "lat": 36.4368,
+    "lng": 140.6138,
+    "capacityMw": 2000,
+    "fuelType": "Coal",
+    "country": "Japan"
+  },
+  {
+    "id": "WRI1000670",
+    "name": "Matsuura power station",
+    "lat": 33.3552,
+    "lng": 129.6925,
+    "capacityMw": 2000,
+    "fuelType": "Coal",
+    "country": "Japan"
+  }
+]
