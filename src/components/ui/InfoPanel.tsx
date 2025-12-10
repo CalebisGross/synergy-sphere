@@ -107,6 +107,20 @@ export function InfoPanel() {
                                         <div className="text-red-400 font-bold">{res.demand.toLocaleString()}</div>
                                     </div>
                                 </div>
+                                <div className="mt-2 pt-2 border-t border-white/5">
+                                    <div className="text-[9px] text-white/30 uppercase mb-1">Current Load</div>
+                                    <div className="flex items-center gap-2">
+                                        <div className="text-green-400 font-bold">{res.currentLoad.toLocaleString()}</div>
+                                        <div className="flex-1 bg-white/5 h-1 rounded-full overflow-hidden">
+                                            <div
+                                                className="h-full bg-green-500"
+                                                style={{
+                                                    width: `${Math.min(100, (res.currentLoad / Math.max(res.output, res.demand, 1)) * 100)}%`
+                                                }}
+                                            />
+                                        </div>
+                                    </div>
+                                </div>
                             </div>
                         ))}
                     </div>

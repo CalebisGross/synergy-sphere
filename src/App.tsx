@@ -2,6 +2,7 @@ import { Scene } from './components/world/Scene'
 import { GlobalDashboard } from './components/ui/GlobalDashboard'
 import { OptimizationControls } from './components/ui/OptimizationControls'
 import { InfoPanel } from './components/ui/InfoPanel'
+import { GameStatusOverlay } from './components/ui/GameStatusOverlay'
 
 function App() {
   return (
@@ -10,6 +11,7 @@ function App() {
       <GlobalDashboard />
       <OptimizationControls />
       <InfoPanel />
+      <GameStatusOverlay />
     </div>
   )
 }

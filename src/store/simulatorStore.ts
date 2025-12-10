@@ -52,6 +52,10 @@ interface SimulatorState {
     globalEfficiency: number // Output / Input (Target > 1.0 for synergy)
     ephemeralizationIndex: number // Doing more with less
 
+    // Cumulative tracking for ephemeralization
+    cumulativeResourcesDelivered: number
+    cumulativeResourcesConsumed: number
+
     // Actions
     calculateGeodesicDistance: (lat1: number, lon1: number, lat2: number, lon2: number) => number
     constructLink: (sourceId: string, targetId: string) => void
@@ -88,6 +92,9 @@ const dymaxionProjection = geoIcosahedral()
 export const useSimulatorStore = create<SimulatorState>((set, get) => ({
     globalEnergyBudget: 5000000, // Increased to 5M
     materialsStockpile: 1000000, // 1M Tonnes
+
+    cumulativeResourcesDelivered: 0,
+    cumulativeResourcesConsumed: 0,
 
     nodes: [
         {
@@ -282,31 +289,118 @@ export const useSimulatorStore = create<SimulatorState>((set, get) => ({
         }
     }),
 
-    resetSimulation: () => set({ links: [], globalEnergyBudget: 5000000 }),
+    resetSimulation: () => set({
+        links: [],
+        globalEnergyBudget: 5000000,
+        cumulativeResourcesDelivered: 0,
+        cumulativeResourcesConsumed: 0,
+        ephemeralizationIndex: 0
+    }),
 
     tick: (deltaTime: number) => set((state) => {
-        // 1. Calculate Total Potential Generation (TJ/sec)
-        const totalGeneration = state.nodes.reduce((sum, node) => {
+        // Multi-Resource Flow Simulation
+        // Process each resource type: energy, water, materials
+
+        const resourceTypes: ResourceType[] = ['energy', 'water', 'materials']
+        let totalResourcesDelivered = 0
+        let totalResourcesConsumed = 0
+
+        // Create a mutable copy of nodes to update currentLoad
+        const updatedNodes = state.nodes.map(node => ({
+            ...node,
+            resources: node.resources.map(r => ({ ...r, currentLoad: 0 }))
+        }))
+
+        // Process each resource type
+        resourceTypes.forEach(resourceType => {
+            // 1. Calculate Total Generation for this resource type
+            const totalGeneration = state.nodes.reduce((sum, node) => {
+                const resource = node.resources.find(r => r.type === resourceType)
+                return sum + (resource ? resource.output : 0)
+            }, 0)
+
+            // 2. Calculate Total Demand for this resource type
+            const totalDemand = state.nodes.reduce((sum, node) => {
+                const resource = node.resources.find(r => r.type === resourceType)
+                return sum + (resource ? resource.demand : 0)
+            }, 0)
+
+            // 3. Calculate Grid Efficiency
+            // If there are links, use average efficiency; otherwise assume isolated operation at 50%
+            const gridEfficiency = state.links.length > 0
+                ? state.links.reduce((sum, link) => sum + link.efficiency, 0) / state.links.length
+                : 0.5
+
+            // 4. Calculate Resource Delivered (after efficiency losses)
+            const resourceDelivered = Math.min(
+                totalGeneration * gridEfficiency,
+                totalDemand
+            )
+
+            // 5. Update currentLoad for each node
+            // Distribution logic: Proportionally allocate delivered resources
+            if (resourceDelivered > 0) {
+                state.nodes.forEach((node, nodeIndex) => {
+                    const resource = node.resources.find(r => r.type === resourceType)
+
+                    if (resource) {
+                        const nodeResource = updatedNodes[nodeIndex].resources.find(r => r.type === resourceType)
+                        if (!nodeResource) return
+
+                        // For generation nodes: currentLoad = proportion of total delivered
+                        if (resource.output > 0 && totalGeneration > 0) {
+                            const outputRatio = resource.output / totalGeneration
+                            nodeResource.currentLoad = resourceDelivered * outputRatio
+                        }
+                        // For consumption nodes: currentLoad = proportion received
+                        else if (resource.demand > 0 && totalDemand > 0) {
+                            const demandRatio = resource.demand / totalDemand
+                            nodeResource.currentLoad = resourceDelivered * demandRatio
+                        }
+                    }
+                })
+            }
+
+            // 6. Track cumulative metrics for Ephemeralization Index
+            totalResourcesDelivered += resourceDelivered * deltaTime
+            totalResourcesConsumed += totalDemand * deltaTime
+        })
+
+        // Energy Budget Calculation (backward compatible with existing energy flow)
+        const energyGeneration = state.nodes.reduce((sum, node) => {
             const energy = node.resources.find(r => r.type === 'energy')
-            return sum + (energy && node.type === 'generation' ? energy.output : 0)
+            return sum + (energy ? energy.output : 0)
         }, 0)
 
-        // 2. Calculate Total Demand (TJ/sec)
-        const totalDemand = state.nodes.reduce((sum, node) => {
+        const energyDemand = state.nodes.reduce((sum, node) => {
             const energy = node.resources.find(r => r.type === 'energy')
-            return sum + (energy && node.type === 'consumption' ? energy.demand : 0)
+            return sum + (energy ? energy.demand : 0)
         }, 0)
 
-        // 3. Efficiency Factor
-        const gridEfficiency = state.links.length > 0 ? state.globalEfficiency : 0.5
+        const gridEfficiency = state.links.length > 0
+            ? state.links.reduce((sum, link) => sum + link.efficiency, 0) / state.links.length
+            : 0.5
 
-        // 4. Net Calculation
-        const netFlow = (totalGeneration * gridEfficiency) - totalDemand
+        const netEnergyFlow = (energyGeneration * gridEfficiency) - energyDemand
+        const newBudget = state.globalEnergyBudget + (netEnergyFlow * deltaTime)
 
-        const newBudget = state.globalEnergyBudget + (netFlow * deltaTime)
+        // Update cumulative totals
+        const newCumulativeDelivered = state.cumulativeResourcesDelivered + totalResourcesDelivered
+        const newCumulativeConsumed = state.cumulativeResourcesConsumed + totalResourcesConsumed
+
+        // Calculate Ephemeralization Index
+        // Fuller's concept: Doing more with less
+        // Higher values = more efficient use of resources
+        const ephemeralizationIndex = newCumulativeConsumed > 0
+            ? newCumulativeDelivered / newCumulativeConsumed
+            : 0
 
         return {
-            globalEnergyBudget: Math.max(0, newBudget)
+            nodes: updatedNodes,
+            globalEnergyBudget: Math.max(0, newBudget),
+            cumulativeResourcesDelivered: newCumulativeDelivered,
+            cumulativeResourcesConsumed: newCumulativeConsumed,
+            ephemeralizationIndex
         }
     })
 }))

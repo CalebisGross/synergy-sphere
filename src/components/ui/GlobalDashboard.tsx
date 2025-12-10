@@ -1,10 +1,13 @@
 import { useSimulatorStore } from '../../store/simulatorStore'
-import { Activity, Battery, Cpu, TrendingUp } from 'lucide-react'
+import { useGameStore } from '../../store/gameStore'
+import { Activity, Battery, Cpu, TrendingUp, Users, Sparkles } from 'lucide-react'
 
 export function GlobalDashboard() {
     const budget = useSimulatorStore(state => state.globalEnergyBudget)
     const efficiency = useSimulatorStore(state => state.globalEfficiency)
     const linkCount = useSimulatorStore(state => state.links.length)
+    const ephemeralizationIndex = useSimulatorStore(state => state.ephemeralizationIndex)
+    const humanityServed = useGameStore(state => state.globalStats.humanityServed)
 
     return (
         <div className="absolute top-0 left-0 w-full p-6 pointer-events-none flex justify-between items-start z-10 font-mono select-none">
@@ -54,6 +57,28 @@ export function GlobalDashboard() {
                     icon={<TrendingUp size={14} className="text-blue-400" />}
                     trend="flat"
                     color="text-blue-100"
+                />
+
+                <div className="w-px bg-white/10 mx-2" />
+
+                <MetricCell
+                    label="Humanity Served"
+                    value={humanityServed.toFixed(1)}
+                    unit="%"
+                    icon={<Users size={14} className="text-purple-400" />}
+                    trend="up"
+                    color="text-purple-100"
+                />
+
+                <div className="w-px bg-white/10 mx-2" />
+
+                <MetricCell
+                    label="Ephemeralization"
+                    value={ephemeralizationIndex.toFixed(2)}
+                    unit="x"
+                    icon={<Sparkles size={14} className="text-cyan-400" />}
+                    trend="up"
+                    color="text-cyan-100"
                 />
 
             </div>
