@@ -56,7 +56,8 @@ export const useGameStore = create<GameState>((set) => ({
     })
 
     // Apply grid efficiency to effective output
-    const gridEfficiency = simState.links.length > 0 ? simState.globalEfficiency / 100 : 0.5
+    // No links = no infrastructure = no energy delivery
+    const gridEfficiency = simState.links.length > 0 ? simState.globalEfficiency / 100 : 0
     const effectiveEnergyOutput = totalEnergyOutput * gridEfficiency
 
     // Calculate access percentages (capped at 100%)

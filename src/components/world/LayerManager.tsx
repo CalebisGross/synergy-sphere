@@ -1,5 +1,7 @@
 import { DataLayer } from './DataLayer'
 import { ConnectivityLayer } from './ConnectivityLayer'
+import { HumanNeedsLayer } from './HumanNeedsLayer'
+import { EcologyLayer } from './EcologyLayer'
 import { useLayerStore } from '../../store/layerStore'
 
 export function LayerManager() {
@@ -15,11 +17,14 @@ export function LayerManager() {
                 </>
             )}
 
-            {/* Human Needs (Placeholder for now, could act as a filter on DataLayer) */}
+            {/* Human Needs Heatmap */}
             {isLayerActive('human-needs') && (
-                <group>
-                    {/* In future: Heatmap of happiness/needs */}
-                </group>
+                <HumanNeedsLayer />
+            )}
+
+            {/* Ecological Impact (Biomes layer) */}
+            {isLayerActive('biomes') && (
+                <EcologyLayer />
             )}
         </group>
     )
