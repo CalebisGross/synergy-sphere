@@ -4,20 +4,8 @@ import { QuadraticBezierLine } from '@react-three/drei'
 import { Vector3, Color } from 'three'
 import { useFrame } from '@react-three/fiber'
 
-// Helper to convert Lat/Lng to 3D position
-function latLngToVector3(lat: number, lng: number, radius: number = 1) {
-    const phi = (90 - lat) * (Math.PI / 180)
-    const theta = (lng + 180) * (Math.PI / 180)
-
-    const x = -(radius * Math.sin(phi) * Math.cos(theta))
-    const z = radius * Math.sin(phi) * Math.sin(theta)
-    const y = radius * Math.cos(phi)
-
-    return new Vector3(x, y, z)
-}
-
-function FlowArc({ link, start, end, mid }: { link: Link, start: Vector3, end: Vector3, mid: Vector3 }) {
-    const ref = useRef<any>(null)
+function FlowArc({ link: _link, start, end, mid }: { link: Link, start: Vector3, end: Vector3, mid: Vector3 }) {
+    const ref = useRef<typeof QuadraticBezierLine | null>(null)
 
     useFrame((state, delta) => {
         if (ref.current && ref.current.material) {

@@ -1,7 +1,7 @@
-import { useRef, useMemo, useEffect, useState } from 'react'
+import { useRef, useEffect, useState } from 'react'
 import { useSimulatorStore } from '../../store/simulatorStore'
-import { useLoader, useThree } from '@react-three/fiber'
-import { TextureLoader, Mesh, CanvasTexture, DoubleSide, NearestFilter, BufferGeometry, Float32BufferAttribute } from 'three'
+import { useLoader } from '@react-three/fiber'
+import { TextureLoader, Mesh, CanvasTexture, DoubleSide, NearestFilter } from 'three'
 import { Sphere } from '@react-three/drei'
 import { geoIcosahedral } from 'd3-geo-polygon'
 import { geoGraticule, geoPath } from 'd3-geo'
@@ -12,7 +12,6 @@ import * as topojson from 'topojson-client'
 function DymaxionPlane() {
     const canvasRef = useRef<HTMLCanvasElement>(document.createElement('canvas'))
     const [texture, setTexture] = useState<CanvasTexture | null>(null)
-    const [geometry, setGeometry] = useState<BufferGeometry | null>(null)
 
     // 1. Fetch Data & Generate Texture
     useEffect(() => {
@@ -25,9 +24,7 @@ function DymaxionPlane() {
                 const context = canvas.getContext('2d')
                 if (!context) return
 
-                // Style: Cyber-blueprint
-                const oceanColor = 'rgba(0,0,0,0)' // Transparent background for cutout effect? Or Dark Blue?
-                // Actually, let's do Dark Blue for Ocean, Cyan for Land
+                // Style: Cyber-blueprint (Dark Blue for Ocean, Cyan for Land)
                 context.clearRect(0, 0, canvas.width, canvas.height)
 
                 // Projection

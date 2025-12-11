@@ -14,9 +14,11 @@ const cities = citiesData as ProcessedCity[]
 const MW_TO_TJ_FACTOR = 10
 
 // Cities: Population to TJ demand
-// ~2.5 MWh/person/year = 0.009 TJ/person/year
-// Scaled down by 1000 for game balance
-const POPULATION_TO_TJ_DEMAND = 0.000009
+// Scaled to create balanced gameplay where supply ≈ demand
+// First 100 plants (biggest in world) produce ~5M TJ
+// First 50 cities (biggest in world) have ~600M population
+// 600M × 0.01 = 6M TJ demand ≈ supply for balanced gameplay
+const POPULATION_TO_TJ_DEMAND = 0.01
 
 // Fuel type efficiency multipliers (affects output)
 const FUEL_EFFICIENCY: Record<string, number> = {

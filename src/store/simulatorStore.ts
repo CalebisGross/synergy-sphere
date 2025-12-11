@@ -1,10 +1,8 @@
 import { create } from 'zustand'
-import { geoAitoff } from 'd3-geo-projection' // Fallback if Polygon fails, but we'll try to find the polyhedral one
 // Note: d3-geo-polygon might not have types. We use 'any' or just standard math if needed.
-// Actually, standard d3-geo-projection has 'geoAitoff' which is adequate, but 'geoPolyhedralWaterman' or similar is closer.
 // For TRUE Dymaxion, we need d3-geo-polygon.
 import { geoIcosahedral } from 'd3-geo-polygon'
-import { loadWorldDataSubset, loadWorldData } from '../data/dataLoader'
+import { loadWorldDataSubset } from '../data/dataLoader'
 
 // Constants
 const EARTH_RADIUS_KM = 6371
@@ -238,17 +236,16 @@ export const useSimulatorStore = create<SimulatorState>((set, get) => ({
         // Apply to State if Affordable
         if (state.globalEnergyBudget >= totalCost) {
 
-            // Calculate Global Efficiency
-            // New Formula: (Total Demand Met) / (Total Energy Cost of Grid)
-            const totalCapacity = nodes.reduce((acc, n) => {
-                const energyProfile = n.resources.find(r => r.type === 'energy')
-                return acc + (energyProfile ? energyProfile.output : 0)
-            }, 0)
+            // Calculate Global Efficiency as average link efficiency (percentage)
+            // Each link's efficiency is based on transmission loss over distance
+            const avgLinkEfficiency = mstLinks.length > 0
+                ? mstLinks.reduce((sum, link) => sum + link.efficiency, 0) / mstLinks.length
+                : 0
 
             return {
                 links: mstLinks,
                 globalEnergyBudget: state.globalEnergyBudget - totalCost,
-                globalEfficiency: (totalCapacity / (totalCost || 1)) * 100
+                globalEfficiency: avgLinkEfficiency * 100 // Convert to percentage (0-100)
             }
         } else {
             console.warn("Insufficient Intuition (Budget) for Global Optimal Topology")

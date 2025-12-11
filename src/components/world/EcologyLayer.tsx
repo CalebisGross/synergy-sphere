@@ -3,6 +3,7 @@ import { useFrame } from '@react-three/fiber'
 import { Line } from '@react-three/drei'
 import { useSimulatorStore } from '../../store/simulatorStore'
 import type { Node, Link } from '../../store/simulatorStore'
+import * as THREE from 'three'
 import { Vector3, Color, DoubleSide } from 'three'
 
 // Max output for normalization (Three Gorges Dam ~270,000 TJ equivalent)
@@ -33,7 +34,7 @@ interface ExtractionIndicatorProps {
 }
 
 function ExtractionIndicator({ position, color, intensity }: ExtractionIndicatorProps) {
-    const ref = useRef<any>()
+    const ref = useRef<THREE.Mesh>(null)
 
     // Ripple/pulse animation
     useFrame((state) => {

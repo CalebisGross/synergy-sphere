@@ -26,15 +26,6 @@ interface RawPowerPlant {
   country_long: string
 }
 
-interface RawCity {
-  id: string
-  city: string
-  lat: string
-  lng: string
-  population: string
-  country: string
-}
-
 interface ProcessedPowerPlant {
   id: string
   name: string
@@ -121,8 +112,8 @@ async function fetchPowerPlants(): Promise<ProcessedPowerPlant[]> {
 async function fetchCities(): Promise<ProcessedCity[]> {
   console.log('Fetching SimpleMaps World Cities...')
 
-  // SimpleMaps free tier basic dataset
-  const url = 'https://simplemaps.com/static/data/world-cities/basic/simplemaps_worldcities_basicv1.77.zip'
+  // SimpleMaps free tier basic dataset (requires download and unzip)
+  // const url = 'https://simplemaps.com/static/data/world-cities/basic/simplemaps_worldcities_basicv1.77.zip'
 
   // Since we can't unzip easily, use a fallback approach with pre-known major cities
   // In production, you would download and unzip the file

@@ -2,6 +2,7 @@ import { useRef, useMemo } from 'react'
 import { useFrame } from '@react-three/fiber'
 import { useSimulatorStore } from '../../store/simulatorStore'
 import type { Node } from '../../store/simulatorStore'
+import * as THREE from 'three'
 import { Vector3, Color, DoubleSide } from 'three'
 
 // Population-to-demand conversion factor (from dataLoader.ts)
@@ -53,7 +54,7 @@ interface NeedsIndicatorProps {
 }
 
 function NeedsIndicator({ position, color, satisfaction, population }: NeedsIndicatorProps) {
-    const ref = useRef<any>()
+    const ref = useRef<THREE.Mesh>(null)
 
     // Pulse animation - faster pulse for lower satisfaction (visual urgency)
     useFrame((state) => {

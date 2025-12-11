@@ -1,13 +1,18 @@
 import { create } from 'zustand'
 import { useGameStore } from './gameStore'
 
+interface GameStats {
+    energyAccess: number
+    ecologicalStress: number
+}
+
 export interface Scenario {
     id: string
     title: string
     description: string
     objective: string // Text description
-    checkWinCondition: (stats: any) => boolean
-    checkLossCondition: (stats: any) => boolean
+    checkWinCondition: (stats: GameStats) => boolean
+    checkLossCondition: (stats: GameStats) => boolean
 }
 
 interface ScenarioState {

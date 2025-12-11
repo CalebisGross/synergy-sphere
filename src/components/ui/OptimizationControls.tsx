@@ -1,7 +1,8 @@
 import { useSimulatorStore } from '../../store/simulatorStore'
 import { useLayerStore } from '../../store/layerStore'
+import { useEducationStore } from '../../store/educationStore'
 import type { LayerId } from '../../store/layerStore'
-import { Zap, RotateCcw, Map, Globe, Layers, Heart, Leaf, Activity, Eye, EyeOff } from 'lucide-react'
+import { Zap, RotateCcw, Map, Globe, Layers, Heart, Leaf, Activity, Eye, EyeOff, BookOpen } from 'lucide-react'
 
 interface LayerToggleProps {
     id: LayerId
@@ -81,12 +82,37 @@ export function OptimizationControls() {
     const toggleLayer = useLayerStore(state => state.toggleLayer)
     const isLayerActive = useLayerStore(state => state.isLayerActive)
 
+    const {
+        openAboutPanel,
+        showDymaxionInfo,
+        hasDismissedDymaxionExplanation,
+        triggerContextualQuote
+    } = useEducationStore()
+
+    const handleViewModeToggle = () => {
+        const newMode = viewMode === 'globe' ? 'map' : 'globe'
+        setViewMode(newMode)
+
+        // Show Dymaxion explanation when switching to map (if not dismissed)
+        if (newMode === 'map' && !hasDismissedDymaxionExplanation) {
+            showDymaxionInfo()
+        }
+
+        // Trigger contextual quote
+        triggerContextualQuote('view_switch')
+    }
+
+    const handleOptimize = () => {
+        runSolver()
+        triggerContextualQuote('optimization_run')
+    }
+
     return (
         <div className="absolute top-24 right-6 flex flex-col gap-3 pointer-events-auto z-40">
             <div className="flex flex-col gap-3">
                 {/* Primary Action */}
                 <button
-                    onClick={runSolver}
+                    onClick={handleOptimize}
                     className="flex items-center gap-2 bg-cyan-500 hover:bg-cyan-400 text-black px-4 py-3 rounded-lg font-bold shadow-lg shadow-cyan-500/20 transition-all active:scale-95 border-b-4 border-cyan-700 active:border-b-0 active:translate-y-1"
                 >
                     <Zap size={20} fill="black" />
@@ -96,7 +122,7 @@ export function OptimizationControls() {
                 {/* Secondary Actions Row */}
                 <div className="flex gap-2">
                     <button
-                        onClick={() => setViewMode(viewMode === 'globe' ? 'map' : 'globe')}
+                        onClick={handleViewModeToggle}
                         className="flex-1 flex items-center justify-center gap-2 bg-slate-800 hover:bg-slate-700 text-white px-3 py-2 rounded-lg border border-slate-600 transition-all font-mono text-xs uppercase tracking-wider"
                     >
                         {viewMode === 'globe' ? <Map size={14} /> : <Globe size={14} />}
@@ -151,6 +177,15 @@ export function OptimizationControls() {
 
                 {/* Legend */}
                 <LayerLegend />
+
+                {/* About Fuller Button */}
+                <button
+                    onClick={openAboutPanel}
+                    className="flex items-center justify-center gap-2 bg-purple-900/40 hover:bg-purple-900/60 text-purple-200 px-3 py-2 rounded-lg border border-purple-900/50 transition-all font-mono text-xs uppercase tracking-wider mt-2"
+                >
+                    <BookOpen size={14} />
+                    About Fuller
+                </button>
             </div>
         </div>
     )
